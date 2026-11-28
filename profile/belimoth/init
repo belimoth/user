@@ -2,6 +2,8 @@
 
 set -o allexport
 
+# global settings
+
 alias dit=edit
 alias ls="ls -1"
 alias md="mkdir --parents"
@@ -9,14 +11,24 @@ alias begin="{"
 alias then="{"
 alias end="}"
 
-# user_bell=none
-
+user_bell=none
 user_name=belimoth
-user_name_github=belimoth
-user_path=~/desktop
 user_site=belimoth.com
 user_team=subhelion
+
+user_name_gh=belimoth
+user_name_bb
+user_name_gt
+user_name_ch
+
+
+# local settings
+
+user_open=msedge
+user_path=~/desktop
 user_user=zach
+
+#
 
 source $user_path/user/init
 

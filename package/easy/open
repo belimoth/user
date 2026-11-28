@@ -1,5 +1,17 @@
 #!/bin/bash
 
-[[ -z $1 ]] && { start msedge; exit; }
+skip ${user_open:=msedge}
 
-start msedge "$@"
+[[ -z $1 ]] && { start $user_open; exit; }
+
+silo=none
+[[ $1 == code ]] && silo=code
+[[ $1 == data ]] && silo=data
+[[ $1 == text ]] && silo=text
+
+[[ $silo == code ]] && skip ${user_open_code:=
+
+[[ $silo == none ]] || shift
+echo silo: $silo
+
+start $user_open "$@"
