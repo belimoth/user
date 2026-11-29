@@ -16,11 +16,11 @@ user_name=belimoth
 user_site=belimoth.com
 user_team=subhelion
 
-user_name_gh=belimoth
-user_name_bb
-user_name_gt
-user_name_ch
+user_name_gh=belimoth # github
+user_name_ii=belimoth # itch.io
 
+user_team_gh=subhelion
+user_team_ii=subhelion
 
 # local settings
 

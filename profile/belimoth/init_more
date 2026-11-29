@@ -1,0 +1,43 @@
+#!/bin/bash
+
+user_name_bb=         # bitbucket
+user_name_gc=         # google code
+user_name_gh=belimoth # github
+user_name_gl=         # gitlab
+user_name_gt=         # gitea
+
+user_name_aw=         # aws
+user_name_bh=         # bluehost
+user_name_cf=         # cloudflare
+user_name_do=         # digital ocean
+user_name_gd=         # godaddy
+user_name_hv=         # hover
+user_name_nc=         # namecheap
+user_name_nc=belimoth # neocities
+user_name_nw=belimoth # nekoweb
+
+user_name_ii=belimoth # itch.io
+
+user_team_gh=subhelion
+user_team_ii=subhelion
+
+user_name_am=         # amazon
+user_name_ap=         # apple
+user_name_ca=         # cashapp
+user_name_ch=         # cohost
+user_name_co=         # comradery
+user_name_di=         # discord
+user_name_fb=         # facebook
+user_name_ig=         # instagram
+user_name_ko=         # kofi
+user_name_ks=         # kickstarter
+user_name_ms=         # microsoft
+user_name_pa=         # patreon
+user_name_rd=         # reddit
+user_name_sl=         # slack
+user_name_ts=         # tigsource
+user_name_tt=         # tiktok
+user_name_tw=         # twitter
+user_name_ve=         # venmo
+user_name_vi=         # vimeo
+user_name_yt=         # youtube

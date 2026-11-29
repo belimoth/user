@@ -1,6 +1,7 @@
 #!/bin/bash
 
-skip ${user_open:=msedge}
+# skip ${user_open:=msedge}
+var user_open msedge
 
 [[ -z $1 ]] && { start $user_open; exit; }
 
@@ -9,9 +10,24 @@ silo=none
 [[ $1 == data ]] && silo=data
 [[ $1 == text ]] && silo=text
 
-[[ $silo == code ]] && skip ${user_open_code:=
+[[ $silo == code ]] && var user_open_code code
+[[ $silo == data ]] && var user_open_data explorer
+[[ $silo == text ]] && var user_open_data msedge
 
 [[ $silo == none ]] || shift
 echo silo: $silo
+
+[[ $silo == code ]] && {
+	[[ -z $1 ]] ||
+	start $user_open_code "$@"; exit; }
+}
+
+[[ $silo == data ]] && {
+	start $user_open_data "$@"; exit; }
+}
+
+[[ $silo == text ]] && {
+	start $user_open_text "$@"; exit; }
+}
 
 start $user_open "$@"
