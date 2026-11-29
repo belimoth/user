@@ -13,7 +13,10 @@ PWD=$( cygpath --unix $( pwd ) )
 PWD=${PWD/#$HOME/\~}
 
 function var {
-	[[ -v $1 ]] || declare $1=$2
+	[[ -v $1 ]] || [[ -z $2 ]] && declare $1    && return
+	[[ -v $1 ]] || [[ -z $2 ]] || declare $1=$2 && return
+	eval "$1=$2" && return
+	return 1
 }
 
 function let {
