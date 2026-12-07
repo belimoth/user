@@ -1,0 +1,9 @@
+sdl2-gfx             1.0.4#11         Graphics primitives (line, circle, rectangle etc.) with AA support, rotozoomer and other drawing related support functions wrapped up in a C based add-on library for the Simple Direct Media (SDL) cross-platform API layer.
+sdl2-image           2.8.12           SDL_image is an image file loading library. It loads images as SDL surfaces and textures, and supports the following formats: BMP, GIF, JPEG, LBM, PCX, PNG, PNM, TGA, TIFF, WEBP, XCF, XPM, XV
+sdl2-net             2.2.0#3          Networking library for SDL
+sdl2pp               0.18.1           C++11 bindings/wrapper for SDL2
+sdl3-image           3.4.8            SDL_image is an image file loading library. It loads images as SDL surfaces and textures, and supports the following formats: AVIF, BMP, GIF, JPEG, JPEG XL, LBM, PCX, PNG, PNM, TGA, TIFF, WEBP, XCF, XPM, XV
+sdl3-net             3.2.0            A simple, cross-platform wrapper over TCP/IP sockets.
+sdl3-shadercross     3.0.0-preview2   This is a library for translating shaders to different formats, intended for use with SDL's GPU API. It takes SPIRV or HLSL as the source and outputs DXBC, DXIL, SPIRV, MSL, or HLSL.
+sdl3pp               0.11.5           A C++ wrapper for SDL3
+smpeg2               2.0.0#11         SDL MPEG Player Library

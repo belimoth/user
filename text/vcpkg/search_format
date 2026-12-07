@@ -1,0 +1,61 @@
+alembic              1.8.12           Alembic is an open framework for storing and sharing scene data that includes a C++ library, a file format, and client plugins and applications.
+b64                  2.0.0.1#2        libb64 is a library of ANSI C routines for fast encoding/decoding data into and from a base64-encoded format
+bento4               1.6.0-641        Bento4 is a C++ class library and tools designed to read and write ISO-MP4 files. This format is defined in international specifications ISO/IEC 14496-12, 14496-14 and 14496-15.
+cfitsio              4.7.0            Library of C and Fortran subroutines for reading and writing data files in FITS (Flexible Image Transport System) data format
+dtc                  1.8.1            Device Tree Compiler (dtc) toolchain for working with device tree source and binary files and also libfdt, a utility library for reading and manipulating the binary format.
+elfio                3.12#1           A header-only C++ library intended for reading and generating files in the ELF binary format.
+fmt                  12.2.0#1         {fmt} is an open-source formatting library providing a fast and safe alternative to C stdio and C++ iostreams.
+fp16                 2021-02-21#4     Header-only library for conversion to/from half-precision floating point formats
+freeimage            3.18.0#27        Support library for graphics image formats
+happly               1.1.0            A header-only C++ reader/writer for the PLY file format.
+hdf5                 2.2.0            HDF5 is a data model, library, and file format for storing and managing data
+hffix                1.4.1            Financial Information Exchange Protocol C++ Library
+htslib               1.23.1           C library for high-throughput sequencing data formats
+imageinfo            2.0.0            Cross platform super fast single header c++ library to get image size and format without loading/decoding. Support avif, bmp, cur, dds, gif, hdr (pic), heic (heif), icns, ico, jp2, jpeg (jpg), jpx, ktx, png, psd, qoi, tga, tiff (tif), webp ...
+ismrmrd              1.15.0           ISMRM Raw Data Format
+jxrlib               2019.10.9#7      Open source implementation of the jpegxr image format standard.
+lfreist-hwinfo       2025-07-10#1     hwinfo provides an easy-to-use and modern C++ API for retrieving hardware information of your systems components such as CPU, RAM, GPU, Disks, Mainboard, ...
+libass               0.17.5           libass is a portable subtitle renderer for the ASS/SSA (Advanced Substation Alpha/Substation Alpha) subtitle format
+libcbor              0.14.0           libcbor is a C library for parsing and generating CBOR, the general-purpose schema-less binary data format
+libdxfrw             2025-09-25       libdxfrw is a free C++ library to read and write DXF files in both formats, ascii and binary form. It also has rudimentary capabilities to read DWG files.
+libe57format         3.4.1            A library to provide read & write support for the E57 file format.
+libfort              0.5.1            A simple crossplatform library to create formatted text tables
+libgeotiff           1.7.4            Libgeotiff is an open source library on top of libtiff for reading and writing GeoTIFF information tags.
+libgta               1.0.8#5          Libgta is a portable library that implements the Generic Tagged Array (GTA) file format.
+libheif              1.23.7           libheif is an HEIF and AVIF file format decoder and encoder.
+libjxl               0.12.0#1         JPEG XL image format reference implementation
+libmaxminddb         1.14.0           C library for the MaxMind DB file format
+libmikmod            3.3.11.1#13      Mikmod is a module player and library supporting many formats, including mod, s3m, it, and xm.
+libpff               2021-11-14#2     Library and tools to access the Personal Folder File (PFF) and the Offline Folder File (OFF) format.
+libpng               1.6.59           libpng is a library implementing an interface for reading and writing PNG (Portable Network Graphics) format files
+libqcow              20221124#1       Library and tools to access the QEMU Copy-On-Write (QCOW) image format.
+libredwg             0.13.4           GNU LibreDWG is a free C library to handle DWG files. It aims to be a free replacement for the OpenDWG libraries. DWG is the native file format of AutoCAD.
+libvhdi              20251119         Library and tools to access the Virtual Hard Disk (VHD) image format
+libvpx               1.16.0#3         The reference software implementation for the video coding formats VP8 and VP9.
+libxpm               3.5.17#1         XPM format pixmap library
+libzim               9.8.1            The Libzim is the reference implementation for the ZIM file format. It's a software library to read and write ZIM files on many systems and architectures. More information about the ZIM format and the openZIM project at https://openzim.org/.
+lief                 0.17.6#1         LIEF - Library to Instrument Executable Formats
+mailio               0.26.0           mailio is a cross platform C++ library for MIME format and SMTP, POP3 and IMAP protocols. It is based on the standard C++ 17 and Boost library.
+mfl                  0.0.1#3          Computes the layout information for mathematical formulas provided in TeX-like syntax.
+neko-system          1.0.3            A cross-platform C++20 system information library providing memory information, platform detection, and system utilities.
+netcdf-c             4.9.3#5          A set of self-describing, machine-independent data formats that support the creation, access, and sharing of array-oriented scientific data.
+netcdf-cxx4          4.3.1#5          a set of machine-independent data formats that support the creation, access, and sharing of array-oriented scientific data.
+nifly                1.0.0#1          A C++ library for working with the NIF file format
+nifticlib            2022-07-04       Nifticlib is a C I/O library for reading and writing files in the nifti-1 data format.
+nlopt                2.11.0           Library for nonlinear local and global optimization, for functions with and without gradient information.
+opencolorio          2.6.0            OpenColorIO (OCIO) is a complete color management solution geared towards motion picture production with an emphasis on visual effects and computer animation. OCIO provides a straightforward and consistent user experience across all supporting applications while allowing for sophisticated back-end configuration options suitable for high-end production usage. OCIO is compatible with the Academy Color Encoding Specification (ACES) and is LUT-format agnostic, supporting many popular formats.
+openexr              3.5.2            OpenEXR is a high dynamic-range (HDR) image file format developed by Industrial Light & Magic for use in computer imaging applications
+pngwriter            0.7.0#5          PNGwriter is a very easy to use open source graphics library that uses PNG as its output format
+podofo               1.1.1            PoDoFo is a library to work with the PDF file format
+qoixx                0.1.7            Single Header Quite Fast QOI(Quite OK Image Format) Implementation written in C++20
+random123            1.14.0           Random123 is a library of 'counter-based' random number generators (CBRNGs), in which the Nth random number can be obtained by applying a stateless mixing function to N instead of the conventional approach of using N iterations of a stateful transformation.
+rply                 1.1.4#4          ANSI C Library for PLY file format input and output
+rsm-bsa              4.1.0#1          A C++ library for working with the Bethesda archive file format
+salome-medcoupling   9.10.0#1         salome-medcoupling is a part of SALOME platform to manipulate meshes and fields in memory, and use salome-med format for files.
+shared-mime-info     2.5.1            Shared MIME information from Freedesktop.org
+simage               1.8.4            Image file format library abstraction layer
+starlink-ast         9.2.12           The AST library provides a comprehensive range of facilities for attaching world coordinate systems to astronomical data, for retrieving and interpreting that information and for generating graphical output based on it
+suitesparse-rbio     4.3.5#4          RBio: routines for reading/writing sparse matrices in Rutherford/Boeing format in SuiteSparse
+time-shield-cpp      2.0.0            Header-only C++ library for time conversions, formatting, and utilities.
+vili                 1.0.0+20221123#1 A nice and readable data format !
+xbitmaps             1.1.4            X BitMap (XBM) format bitmaps commonly used in X.Org applications

@@ -1,0 +1,10 @@
+blingfire            0.1.8.1#1        BlingFire is a lightning fast Finite State machine and REgular expression manipulation library.
+ctre                 3.11.0           A Compile time PCRE (almost) compatible regular expression matcher
+hyperscan            5.4.2#4          A regular expression library with O(length of input) match times that takes advantage of Intel hardware to provide blazing speed.
+oniguruma            6.9.10           Modern and flexible regular expressions library
+pcre                 8.45#7           Perl Compatible Regular Expressions
+pcre2                10.49#2          Regular Expression pattern matching using the same syntax and semantics as Perl 5.
+re2                  2025-11-05       RE2 is a fast, safe, thread-friendly alternative to backtracking regular expression engines like those used in PCRE, Perl, and Python. It is a C++ library.
+rxspencer            3.9.0#2          Henry Spencer's BSD regular expression library.
+srell                2026.05          SRELL (std::regex-like library) is a regular expression template library for C++.
+vectorscan           5.4.12#1         A portable fork of the high-performance regular expression matching library

@@ -1,0 +1,8 @@
+libftdi              0.20#5           FTDI USB driver with bitbang mode (v0.20)
+libftdi1             1.5#5            FTDI USB driver with bitbang mode
+libusb               1.0.30           a cross-platform library to access USB devices
+libusbmuxd           2023-06-21#1     A client library to multiplex connections from and to iOS devices
+libusbp              1.3.1            The Pololu USB Library (also known as libusbp) is a cross-platform C library for accessing USB devices.
+libuvc               0.0.7#1          a cross-platform library for USB video devices
+usbmuxd              2023-07-21#1     A socket daemon to multiplex connections from and to iOS devices
+yunsmall-usbipdcpp   1.1.0            A C++ library for creating usbip servers

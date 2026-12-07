@@ -1,0 +1,10 @@
+ace:x64-windows-static
+ace[ssl]:x64-windows-static
+openssl:x64-windows-static
+pkgconf:x64-windows
+vcpkg-cmake-config:x64-windows
+vcpkg-cmake-get-vars:x64-windows
+vcpkg-cmake:x64-windows
+vcpkg-msbuild:x64-windows
+vcpkg-pkgconfig-get-modules:x64-windows
+vcpkg-tool-meson:x64-windows

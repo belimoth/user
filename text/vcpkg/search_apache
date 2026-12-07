@@ -1,0 +1,9 @@
+apr                  1.7.6#1          The Apache Portable Runtime (APR) is a C library that forms a system portability layer that covers many operating systems.
+apr-util             1.6.3            Apache Portable Runtime (APR) project  mission is to create and maintain software libraries that provide a predictable and consistent interface to underlying platform-specific implementation
+cppkafka             0.4.1            cppkafka allows C++ applications to consume and produce messages using the Apache Kafka protocol. The library is built on top of librdkafka, and provides a high level API that uses modern C++ features to make it easier to write code while keeping the wrapper's performance overhead to a minimum.
+fbthrift             2026.02.23.00#1  Facebook's branch of Apache Thrift, including a new C++ server.
+iceberg-cpp          0.4.0#2          C++ implementation of Apache Iceberg
+librdkafka           2.15.1           The Apache Kafka C/C++ library
+pulsar-client-cpp    4.2.0            The Apache Pulsar C++ library
+serf                 1.3.10#2         The serf library is a high performance C-based HTTP client library built upon the Apache Portable Runtime (APR) library. It is permissively licensed under the Apache License, v2.
+subversion           2025-12-23#1     Apache Subversion (SVN) - Enterprise-class centralized version control system

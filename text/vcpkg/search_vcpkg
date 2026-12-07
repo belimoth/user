@@ -1,0 +1,22 @@
+vcpkg-boost          2026-08-21
+vcpkg-cmake          2025-08-07
+vcpkg-cmake-config   2026-07-21
+vcpkg-cmake-get-vars 2025-05-29
+vcpkg-get-python     2025-02-09
+vcpkg-get-python-packages 2025-04-05#1
+vcpkg-gfortran       3#3              Metaport to install gfortran dependencies from msys if VCPKG_USE_EXTERNAL_Fortran is false
+vcpkg-gn             2025-08-05       GN is a meta-build system that generates build files for Ninja (GN is the build system for Chromium, Fuchsia, and related projects)
+vcpkg-make           2026-07-09#2
+vcpkg-msbuild        2023-08-08
+vcpkg-pkgconfig-get-modules 2024-04-03
+vcpkg-qmake          2025-05-19
+vcpkg-tool-gn        2025-08-05#1     GN build system
+vcpkg-tool-gyp-next  2022-10-15       https://github.com/nodejs/gyp-next
+vcpkg-tool-lessmsi   1.10.0#1         This is a utility with a graphical user interface and a command line interface that can be used to view and extract the contents of an MSI file.
+vcpkg-tool-meson     1.12.1           Meson build system
+vcpkg-tool-mozbuild  4.0.2            mozbuild is a Python package providing functionality used by Mozilla’s build system
+vcpkg-tool-ninja     2022-03-31#2     Ninja is a small build system with a focus on speed.
+vcpkg-tool-nodejs    24.22.1
+vcpkg-tool-python2   2.7.18#1         Python 2
+   Requires triplet variable X_VCPKG_FORCE_VCPKG_WAYLAND_LIBRARIES to be set.
+   Use the wayland-scanner host tool from vcpkg.

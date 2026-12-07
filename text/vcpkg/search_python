@@ -1,0 +1,13 @@
+casadi               3.8.2            CasADi is a symbolic framework for numeric optimization implementing automatic differentiation in forward and reverse modes on sparse matrix-valued computational graphs. It supports self-contained C-code generation and interfaces state-of-the-art codes such as SUNDIALS, IPOPT etc. It can be used from C++, Python or Matlab/Octave.
+cppitertools         2.3              Range-based for loop add-ons inspired by the Python builtins and itertools library
+cserialport          4.3.3            C++ lightweight cross-platform serial port library and protocol parsing, also support C, C#, Java, Python, Node.js, Electron, Rust etc.
+dpetkov-semver       0.4.1            C++20 Semantic Versioning Library — a faithful translation of python-semanticversion, with deprecated features removed.
+edlib                1.2.7#1          Lightweight, super fast C/C++ (& Python) library for sequence alignment using edit (Levenshtein) distance.
+libtorch             2.13.0           Tensors and Dynamic neural networks in Python with strong GPU acceleration
+nanobind             3.1.0            Tiny and efficient C++/Python bindings
+numcpp               2.17.0           C++ implementation of the Python Numpy library
+openturns            1.26.1           OpenTURNS is a scientific C++ and Python library featuring an internal data model and algorithms dedicated to the treatment of uncertainties.
+python2              2.7.18#7         The Python programming language as an embeddable library
+python3              3.14.9           The Python programming language
+tinynpy              1.1              tiny C++ loader/exporter of python numpy array NPY/NPZ files
+triton               2025-02-15       Triton is a Dynamic Binary Analysis (DBA) framework. It provides internal components like a Dynamic Symbolic Execution (DSE) engine, a dynamic taint engine, AST representations of the x86, x86-64, ARM32 and AArch64 Instructions Set Architecture (ISA), SMT simplification passes, an SMT solver interface and, the last but not least, Python bindings.

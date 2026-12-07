@@ -1,0 +1,4 @@
+knncolle             3.1.1            Collection of KNN algorithms in C++
+knncolle-annoy       0.3.0            knncolle bindings for Annoy search
+knncolle-hnsw        0.3.2            knncolle bindings for HNSW search
+knncolle-kmknn       0.2.0            knncolle bindings for KMKNN search

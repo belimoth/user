@@ -1,0 +1,18 @@
+abumq-ripe           4.2.2#1          Lightweight cryptography library wrapper
+cryptopp             2026-03-02       Crypto++ is a free C++ class library of cryptographic schemes.
+fastio               2024-12-05       fast_io is an extremely fast C++20 input/output library aiming to replace <iostream> and <cstdio>. It supports networking, NT apis, pipe, filesystem, winrt hstring, Qt, OpenSSL, cryptography. It is freestanding and it works on any platform, including dos, win95, wasm, linux kernel, windows kernel or your own operating system kernel. It has no dependencies.
+intel-ipsec          2.0.2            Intel(R) Multi-Buffer Crypto for IPsec Library
+libgcrypt            1.12.2           A general purpose cryptographic library
+libhydrogen          2022-06-21       A lightweight, secure, easy-to-use crypto library suitable for constrained environments
+liboqs               0.15.0           open source C library for quantum-safe cryptographic algorithms.
+libressl             4.4.0            LibreSSL is a TLS/crypto stack. It was forked from OpenSSL in 2014 by the OpenBSD project, with goals of modernizing the codebase, improving security, and applying best practice development processes. LibreSSL provides much of the OpenSSL 1.1 API. Incompatibilities between the projects exist and are unavoidable since both evolve with different goals and priorities.
+libsodium            1.0.22#1         A modern and easy-to-use crypto library
+libsrtp              2.8.1            This package provides an implementation of the Secure Real-time Transport Protocol (SRTP), the Universal Security Transform (UST), and a supporting cryptographic kernel.
+libtomcrypt          1.18.2#4         LibTomCrypt is a fairly comprehensive, modular and portable cryptographic toolkit that provides developers with a vast array of well known published block ciphers, one-way hash functions, chaining modes, pseudo-random number generators, public key cryptography and a plethora of other routines.
+metrohash            1.1.3#5          MetroHash is a set of state-of-the-art hash functions for non-cryptographic use cases
+nettle               4.0              Nettle is a low-level cryptographic library that is designed to fit easily in more or less any context: In crypto toolkits for object-oriented languages (C++, Python, Pike, ...), in applications like LSH or GNUPG, or even in kernel space.
+openssl              3.6.5#2          OpenSSL is an open source project that provides a robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library.
+pbc                  0.5.14#9         Pairing-Based Crypto library provides low-level routines for pairing-based cryptosystems.
+qca                  2.3.10#1         Qt Cryptographic Architecture (QCA).
+wincrypt             0.0#4            Windows Cryptography.
+wolfssl              5.9.4            TLS and Cryptographic library for many platforms

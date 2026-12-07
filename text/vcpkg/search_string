@@ -1,0 +1,21 @@
+c89stringutils       0.0.3            string functions from newer standards / common non-standards for C89
+fixed-string         0.1.1            Header-only C++17 library provides a string class with std::array fixed-size semantic.
+kcodecs              6.31.0#1         String encoding library
+kf5codecs            5.116.0          String encoding library
+leveldb              2026-03-11       LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values.
+libidn2              2.3.7#3          GNU Libidn is an implementation of the Stringprep, Punycode and IDNA 2003 specifications. Libidn's purpose is to encode and decode internationalized domain names.
+libstemmer           2025.3.0.1       Snowball is a small string processing language designed for creating stemming algorithms for use in Information Retrieval
+libversion           3.0.4#1          Advanced version string comparison library
+llnl-units           0.13.1#1         A run-time C++ library for working with units of measurement and conversions between them and with string representations of units and measurements
+orefkov-simstr       1.9.1            Yet another C++ strings library implementation
+pravila00-enum-string 2023-10-16       A utility to provide stringizing support for C++ enums.
+pystring             1.2.0            Pystring is a collection of C++ functions which match the interface and behavior of python's string class methods using std::string
+rapidfuzz-cpp        3.3.3            Rapid fuzzy string matching library for C++ using the Levenshtein Distance.
+str-view             0.8.1            A simple, robust, and convenient library for read-only string handling in C.
+string-lite          0.0.0            String algorithms for C+11 and later in a single-file header-only library
+string-view-lite     1.8.2            A C++17-like string_view for C++98, C++11 and later in a single-file header-only library
+strtk                2020-09-14#4     robust, optimized and portable string processing algorithms for the C++ language
+usearch              2.25.3#1         Fastest Search & Clustering engine × for Vectors & Strings
+vlpp                 1.2.10.2         Common C++ construction, including string operation / generic container / linq / General-LR parser generator / multithreading / reflection for C++ / etc
+xorstr               2021-11-20       Heavily vectorized c++17 compile time string encryption
+zmij                 1.2              A fast floating-point-to-string conversion library for C and C++

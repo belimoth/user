@@ -1,0 +1,18 @@
+brynet               1.12.2           A C++ header only cross platform high performance tcp network library, and support SSL/HTTP/Websocket.
+bsio                 1.0.0            networking library, ans support HTTP/WebSocket, based on asio.
+cpp-httplib          0.63.0           A single file C++11 header-only HTTP/HTTPS server and client library
+evpp                 0.7.0#9          A modern C++ network library based on libevent for developing high performance network services in TCP/UDP/HTTP protocols.
+fawdlstty-libfv      0.1.0            libfv is C++20 header-only network library, support TCP/SSL/Http/websocket server and client
+ixwebsocket          12.1.0           Lightweight WebSocket Client and Server + HTTP Client and Server
+libevhtp             1.2.18#6         Libevhtp was created as a replacement API for Libevent's current HTTP API.
+liblsquic            3.3.2#1          An implementation of the QUIC and HTTP/3 protocols.
+libmicrohttpd        1.0.5            GNU libmicrohttpd is a small C library that is supposed to make it easy to run an HTTP server as part of another application
+libsharp             1.0.0            Library for fast spherical harmonic transforms, see http://arxiv.org/abs/1303.4945
+libsoup              3.8.1            HTTP Library for GLib
+msh3                 0.8.0            Minimal HTTP/3 library
+nghttp2              1.70.0           Implementation of the Hypertext Transfer Protocol version 2 in C
+nghttp3              1.18.0           Implementation of RFC 9114 HTTP/3 mapping over QUIC and RFC 9204 QPACK in C
+proxygen             2026.02.23.00    It comprises the core C++ HTTP abstractions used at Facebook.
+rsocket              2021.08.30.00#5  C++ implementation of RSocket http://rsocket.io
+slick-net            4.1.1            A modern C++20 networking library providing HTTP/HTTPS client, WebSocket/WebSocket Secure client, and HTTP streaming support built on Boost.Beast and Boost.Asio
+status-code          2026-04-29       Proposed SG14 status_code for the C++ standard (https://wg21.link/P1028).

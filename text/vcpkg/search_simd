@@ -1,0 +1,16 @@
+avir                 3.1              High-quality pro HDR image resizing / scaling C++ library, including a very fast, precise, SIMD Lanczos resizer
+eve                  2023.2.15        EVE - the Expressive Vector Engine : C++20 SIMD Programming Library
+highway              1.4.0            Performance-portable, length-agnostic SIMD with runtime dispatch
+hlslpp               3.9              Math library using HLSL syntax with multiplatform SIMD support.
+neon2sse             2026-10-26       The platform independent header allowing to compile any C/C++ code containing ARM NEON intrinsic functions for x86 target systems using SIMD up to AVX2 intrinsic functions
+psimd                2021-02-21#4     Portable 128-bit SIMD intrinsics
+simd                 7.2.165          Simd image processing and machine learning library, designed for C and C++ programmers
+simde                0.8.4-rc3        Implementations of SIMD instruction sets for systems which don't natively support them
+simsimd              6.5.16#1         Fastest similarity-measures and distance functions on the Wild West – vectors, strings, short molecules, and even DNA sequences. All with a pinch of SIMD for both x86 and ARM.
+sleef                3.9.0#3          SIMD Library for Evaluating Elementary Functions, vectorized libm and DFT
+stringzilla          5.1.2            StringZilla is the GodZilla of string libraries, using SIMD and SWAR to accelerate string operations on modern CPUs.
+turbobase64          2023.8#2         Fastest Base64 SIMD/Neon library
+vc                   1.4.5            SIMD Vector Classes for C++
+vectorclass          2.02.03          C++ class library for using the Single Instruction Multiple Data (SIMD) instructions in modern Microprocessors
+x86-simd-sort        7.0              C++ template library for high performance SIMD based sorting algorithms
+xsimd                14.3.0           Modern, portable C++ wrappers for SIMD intrinsics

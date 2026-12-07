@@ -1,0 +1,21 @@
+consteig             1.2.0            Header-only C++17 constexpr library for compile-time eigenvalue and eigenvector computation
+constexpr            1.0#3            Small MIT License Library of general stdlib functions written as C++11 constexpr functions.
+constexpr-contracts  2020-08-09#3     A constexpr-friendly, optimisation-friendly contracts library.
+cthash               2024-11-16       constexpr implementation of SHA-2 and SHA-3 family of hashes
+frozen               1.2.0            Header-only library that provides 0 cost initialization for immutable containers and various algorithms. Frozen provides:immutable (a.k.a. frozen), constexpr-compatible versions of std::set, std::unordered_set, std::map and std::unordered_map and 0-cost initialization version of std::search for frozen needles using Boyer-Moore or Knuth-Morris-Pratt algorithms.
+morton-nd            4.0.0#3          header-only constexpr library for fast Morton encoding/decoding in N dimensions.
+sprout               2019-06-20#2     C++11/14 constexpr based Containers, Algorithms, Random numbers, Parsing, Ray tracing, Synthesizer, and others
+astr                 0.3.1            Compile-time array string header-only library.
+better-enums         0.11.3           C++ compile-time enum to string, iteration, in a single header file.
+ctbignum             2019-08-02#5     This is a header-only template library for fixed-width "small big-integer" computations, for use during run-time as well as compile-time.
+gcem                 1.18.0           A C++ compile-time math library using generalized constant expressions
+libobfuscate         1.0.0            Guaranteed compile-time string literal obfuscation header-only library for C++14.
+mtlt                 1.0.0            Tonitaga 2024. MTLT is a header-only math matrix library that allows you to do compile-time calculations, perform atomic operations, and contains all the basic operations on matrices. The library is written in STL style, supports joint work with STL algorithms. Since C++11
+obfuscxx             1.3.7            Header-only compile-time variables obfuscation library for C++20
+refl-cpp             0.12.4           Static reflection for C++17 (compile-time enumeration, attributes, proxies, overloads, template functions, metaprogramming).
+   Cf. https://github.com/getsentry/sentry-native#compile-time-options
+   Cf.https://github.com/getsentry/sentry-native#compile-time-options
+   Cf. https://github.com/getsentry/sentry-native#compile-time-options
+   Cf.https://github.com/getsentry/sentry-native#compile-time-options
+skcrypter            2021-12-03       Compile-time, Usermode + Kernelmode, safe and lightweight string crypter library for C++11
+units                3.6.1            A compile-time, header-only, dimensional-analysis and unit-conversion library for C++23 with no dependencies.

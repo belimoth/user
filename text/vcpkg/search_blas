@@ -1,0 +1,8 @@
+clblas               2.12#8           clBLAS is an OpenCL 1.2 accelerated BLAS (Basic Linear Algebra Subsystem) library.
+clblast              1.7.0            A modern, lightweight, performant and tunable OpenCL BLAS library written in C++11.
+liblas               1.8.1#17         A C/C++ library for reading and writing the very common LAS LiDAR format.
+numkong              7.8.1            NumKong (previously SimSIMD) delivers mixed-precision numerics that are often faster and more accurate than standard BLAS libraries
+openblas             0.3.34           OpenBLAS is an optimized BLAS library based on GotoBLAS2 1.13 BSD version.
+suitesparse-graphblas 10.5.1           SuiteSparse:GraphBLAS: graph algorithms in the language of linear algebra
+suitesparse-lagraph  1.2.2#3          LAGraph: Library plus test harness for collecting algorithms that use GraphBLAS
+xtensor-blas         0.23.0           BLAS extension to xtensor

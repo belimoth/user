@@ -1,0 +1,10 @@
+ada-url              4.0.0            WHATWG-compliant and fast URL parser written in modern C++
+cpr                  1.15.1           C++ Requests is a simple wrapper around libcurl inspired by the excellent Python Requests project.
+curl                 8.23.0           A library for transferring data with URLs
+curlcpp              3.1#1            An object oriented C++ wrapper for CURL (libcurl)
+curlpp               2018-06-15#11    C++ wrapper around libcURL
+libcurl-simple-https 2022-02-14       Very simple HTTPS interface built atop libcurl
+neko-network         1.0.4            Neko Network is a modern, easy-to-use, and efficient C++20 network library built on top of libcurl.
+restclient-cpp       0.5.3            Simple REST client for C++. It wraps libcurl for HTTP requests.
+skyr-url             3.0.0            A C++ library that implements the WhatWG URL specification
+upa-url              2.6.0            An implementation of the WHATWG URL Standard in C++

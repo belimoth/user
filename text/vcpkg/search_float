@@ -1,0 +1,9 @@
+half                 2.2.1#1          C++ library for half precision floating point arithmetics.
+mpdecimal            4.0.1            Correctly rounded arbitrary precision decimal floating point arithmetic (libmpdec)
+ryu                  2.0#10           Ryu generates the shortest decimal representation of a floating point number that maintains round-trip safety.
+fdlibm               5.3#7            FDLIBM (Freely Distributable LIBM) is a C math library for machines that support IEEE 754 floating-point arithmetic
+idyntree             15.0.0           Multibody Dynamics Library designed for Free Floating Robots.
+intelrdfpmathlib     20U5             Intel(R) Decimal Floating-Point Math Library
+mpfr                 4.2.2#2          The MPFR library is a C library for multiple-precision floating-point computations with correct rounding
+sz                   3.4.0            SZ3: a modular error-bounded lossy compressor for scientific floating-point data. Header-only C++17 library, with an optional command-line tool and HDF5 filter.
+xnnpack              2024-08-20#1     High-efficiency floating-point neural network inference operators for mobile, server, and Web

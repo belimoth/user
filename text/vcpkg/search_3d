@@ -1,0 +1,60 @@
+anari                0.15.0           Cross-Platform 3D Rendering Engine API.
+ashes                2023-03-12       Drop-in replacement to Vulkan's shared library, allowing the use of OpenGL or Direct3D11 in addition to Vulkan.
+box3d                0.1.0            A 3D physics engine for games
+coin                 4.0.8#1          A high-level 3D visualization library with Open Inventor 2.1 API
+cwapi3d              32.219.1         CwAPI3D is the Cadwork 3D plugin architecture in C++.
+d3d12-memory-allocator 3.2.0            Easy to integrate D3d12 memory allocation library from GPUOpen
+d3dx12               may2021#1        The D3D12 Helper Library
+draco                1.5.9             A library for compressing and decompressing 3D geometric meshes and point clouds. It is intended to improve the storage and transmission of 3D graphics.
+dxsdk-d3dx           9.29.952.8#7     Redistributable package for the legacy DirectX SDK's D3DX9, D3DX10, and/or D3DX11 utility libraries.
+dxut                 11.32            A "GLUT"-like framework for Direct3D 11.x Win32 desktop applications
+effects11            11.29#3          Effects for Direct3D 11 (FX11) is a management runtime for authoring HLSL shaders, render state, and runtime variables together.
+ezc3d                1.7.2            C3D reader/writer
+f3d                  3.2.0#1          A fast and minimalist 3D viewer
+fltk                 1.3.11#1         FLTK (pronounced fulltick) is a cross-platform C++ GUI toolkit for UNIX/Linux (X11), Microsoft Windows, and MacOS X. FLTK provides modern GUI functionality without the bloat and supports 3D graphics via OpenGL and its built-in GLUT emulation.
+fmem                 c-libs-2ccee3d2fb#3 A cross-platform library for opening memory-backed libc streams.
+gaussianlib          2024-11-03       Basic linear algebra C++ library for 2D and 3D applications
+gmsh                 4.15.2           Gmsh is an open source 3D finite element mesh generator with a built-in CAD engine and post-processor.
+gpgmm                0.1.2#1          GPGMM is a General-Purpose GPU Memory Management library. It provides a common set of GPU memory routines optimized for GPUs. The library helps developers manage video memory by implementing the necessary functionality across components based on Vulkan or D3D12
+gts                  0.7.6#9          3D surfaces meshed with interconnected triangles
+gz-gui               9.0.2#1          Gazebo GUI builds on top of Qt to provide widgets which are useful when developing robotics applications, such as a 3D view, plots, dashboard, etc, and can be used together in a convenient unified interface.
+gz-rendering         9.5.0#1          Gazebo Rendering is a C++ library designed to provide an abstraction for different rendering engines. It offers unified APIs for creating 3D graphics applications.
+im3d                 2022-10-11       Immediate mode rendering and 3d gizmos
+imath                3.2.3            Imath is a C++ and Python library of 2D and 3D vector, matrix, and math operations for computer graphics.
+imguizmo             1.10             Immediate mode 3D gizmo for scene editing and other controls based on Dear ImGui
+implot3d             0.5              Immediate Mode 3D Plotting
+irrlicht             1.8.5#2          The Irrlicht Engine is an open source realtime 3D engine written in C++. It is cross-platform, using D3D, OpenGL and its own software renderers.
+klein                2021-05-09       Klein is an implementation of P(R*_{3, 0, 1}), aka 3D Projective Geometric Algebra. It is designed for applications that demand high-throughput (animation libraries, kinematic solvers, etc).
+lib3mf               2.5.0#1          lib3mf is an implementation of the 3D Manufacturing Format file standard
+libmorton            0.2.12           Header-only library for encoding/decoding Morton codes in/from 2D/3D coordinates
+libqglviewer         2.9.1#4          libQGLViewer is an open source C++ library based on Qt that eases the creation of OpenGL 3D viewers. Attention: Last upstream activity in December 2022.
+libspnav             0.2.3#3          Library for communicating with spacenavd or 3dxsrv to get input from 6-dof devices.
+llgl                 2023-03-05#1     Low Level Graphics Library (LLGL) is a thin abstraction layer for the modern graphics APIs OpenGL, Direct3D, Vulkan, and Metal.
+mathc                2019-09-29#3     Pure C math library for 2D and 3D programming
+mesa                 26.2.5           Mesa - The 3D Graphics Library
+netgen               6.2.2401#4       NETGEN is an automatic 3d tetrahedral mesh generator. It accepts input from constructive solid geometry (CSG) or boundary representation (BRep) from STL file format. The connection to a geometry kernel allows the handling of IGES and STEP files. NETGEN contains modules for mesh optimization and hierarchical mesh refinement.
+nvrhi                2026-02-26       NVIDIA Rendering Hardware Interface abstraction layer for D3D11, D3D12, and Vulkan
+nvtt                 2.1.2#9          Texture processing tools with support for Direct3D 10 and 11 formats.
+octomap              1.10.1           An Efficient Probabilistic 3D Mapping Framework Based on Octrees
+ogre                 14.5.2           3D Object-Oriented Graphics Rendering Engine
+ogre-next            3.0.0            Ogre Next - scene-oriented, flexible 3D engine written in C++
+openmvg              2.1#4            open Multiple View Geometry library. Basis for 3D computer vision and Structure from Motion.
+osg                  3.6.5#29         The OpenSceneGraph is an open source high performance 3D graphics toolkit.
+osgearth             3.8.1            osgEarth - 3D Maps for OpenSceneGraph
+pcl                  1.15.1#1         Point Cloud Library (PCL) is open source library for 2D/3D image and point cloud processing.
+qt3d                 6.11.2           Qt 3D provides a fully configurable renderer that enables developers to quickly implement any rendering pipeline that they need.
+qt5-3d               5.15.19#1        Qt 3D provides functionality for near-realtime simulation systems with support for 2D and 3D rendering in both Qt C++ and Qt Quick applications.
+qt5-datavis3d        5.15.19          The Qt Data Visualization module provides a way to visualize data in 3D as bar, scatter, and surface graphs.
+qt5-quick3d          5.15.19          Qt Quick 3D provides a high-level API for creating 3D content and 3D user interfaces based on Qt Quick.
+qtdatavis3d          6.11.2           The Qt Data Visualization module enables you to visualize data in 3D as bar, scatter, and surface graphs.
+qtgraphs             6.11.2           The Qt Graphs module enables you to visualize data in 3D as bar, scatter, and surface graphs.
+qtquick3d            6.11.2           Qt Quick 3D provides a high-level API for creating 3D content and 3D user interfaces based on Qt Quick.
+qtquick3dphysics     6.11.2           Qt Quick 3D Physics provides a high-level API for physics simulation.
+quarter              1.2.3#1          Coin3D GUI binding for Qt
+reactphysics3d       0.10.2#1         Open source C++ physics engine library in 3D
+scenepic             1.1.2            A Powerful, easy to use, and portable visualization toolkit for mixed 3D and 2D content
+sfcgal               2.3.0#1          sfcgal is a C++ wrapper library around CGAL with the aim of supporting ISO 191007:2013 and OGC Simple Features for 3D operations.
+spz                  2.1.0            File format for 3D Gaussian splats.
+tinyply              3.0              C++11 ply 3d mesh format importer & exporter
+v-hacd               4.1.0            The V-HACD library decomposes a 3D surface into a set of "near" convex parts.
+vtk                  9.3.0-pv5.12.1#18 Software system for 3D computer graphics, image processing, and visualization

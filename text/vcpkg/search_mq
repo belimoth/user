@@ -1,0 +1,6 @@
+hareflow             0.4.1            Hareflow: A RabbitMQ C++ stream client.
+librabbitmq          0.17.0           A C-language AMQP client library for use with v2.0+ of the RabbitMQ broker.
+rmqcpp               1.0.0#2          rmqcpp - A C++ library for RabbitMQ.
+simpleamqpclient     2.5.1            Simple C++ Interface to rabbitmq-c
+z85                  1.0#2            Z85 is a binary-to-text encoding library. It implements ZeroMQ Base-85 Encoding Algorithm and provides custom padding.
+zeromq               4.3.5#3          The ZeroMQ lightweight messaging kernel is a library which extends the standard socket interfaces with features traditionally provided by specialised messaging middleware products

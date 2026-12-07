@@ -1,0 +1,66 @@
+7zip                 26.5             Library for archiving file with a high compression ratio.
+aklomp-base64        0.5.2            Implementation of a base64 stream encoding/decoding library in C99 with SIMD (AVX2, AVX512, NEON, AArch64/NEON, SSSE3, SSE4.1, SSE4.2, AVX) and OpenMP acceleration
+alac                 2017-11-03-c38887c5#4 The Apple Lossless Audio Codec (ALAC) is a lossless audio codec developed by Apple and deployed on all of its platforms and devices.
+alac-decoder         0.2#7            ALAC C implementation of a decoder, written from reverse engineering the file format
+aom                  3.15.2           AV1 codec library
+basisu               2.50#1           Basis Universal is a supercompressed GPU texture and video compression format that outputs a highly compressed intermediate file format (.basis) that can be quickly transcoded to a wide variety of GPU texture compression formats.
+bcg729               1.1.2            Bcg729 is an open source implementation of the ITU G.729 Annex A and B codec.
+bit7z                4.1.0            A C++ static library offering a clean and simple interface to the 7-zip shared libraries.
+blosc                1.21.6           A blocking, shuffling and loss-less compression library that can be faster than `memcpy()`
+brotli               1.2.1            a generic-purpose lossless compression algorithm that compresses data using a combination of a modern variant of the LZ77 algorithm, Huffman coding and 2nd order context modeling.
+bxzstr               1.2.3            A C++ header-only ZLib/libBZ2/libLZMA/Zstandard wrapper.
+bzip2                1.0.8#6          bzip2 is a freely available, patent free, high-quality data compressor. It typically compresses files to within 10% to 15% of the best available techniques (the PPM family of statistical compressors), whilst being around twice as fast at compression and six times faster at decompression.
+bzip3                1.5.5            A better and stronger spiritual successor to BZip2.
+convectionkernels    2022-06-08       Fast, high-quality texture compression library for many formats, also known as cvtt
+cppcodec             0.2#4            Header-only C++11 library to encode/decode base64, base64url, base32, base32hex and hex (a.k.a. base16) as specified in RFC 4648, plus Crockford's base32.
+fastlz               2024-08-02#1     A lightning-fast lossless compression library
+fastpfor             0.3.1#1          Fast integer compression
+fdk-aac              2.0.3#2          A standalone Third-Party Modified Version of the Fraunhofer FDK AAC Codec Library for Android. Uses a fork without HE-AAC, HE-AACv2, or xHE-AAC support to avoid patent licensing and GPL compatibility issues when built without the he-aac option.
+gzip-hpp             0.1.0#2          Gzip header-only C++ library
+htscodecs            1.6.7            Custom compression for CRAM and others.
+inflatelib           0.3.0            A Deflate and Deflate64 decompression library
+jbig2dec             0.20             a decoder library and example utility implementing the JBIG2 bi-level image compression spec. Also known as ITU T.88 and ISO IEC 14492, and included by reference in Adobe's PDF version 1.4 and later.
+jbigkit              2.1#7            A software implementation of the JBIG1 data compression standard (ITU-T T.82)
+karchive             6.31.0#1         File compression
+kf5archive           5.116.0#1        File compression
+kubazip              0.3.15           A portable, simple zip library written in C
+lastools             2.0.5            LAStools: award-winning software for efficient LiDAR processing (with LASzip)
+laszip               3.5.0            LASzip - free and lossless LiDAR compression
+libde265             1.1.3            Open h.265 video codec implementation.
+libdeflate           1.26             libdeflate is a library for fast, whole-buffer DEFLATE-based compression and decompression.
+libilbc              3.0.4            Open source implementation of the Internet Low Bit Rate Codec (iLBC) / RFC 3951 codec from the WebRTC project.
+libjpeg-turbo        3.2.0#1          libjpeg-turbo is a JPEG image codec that uses SIMD instructions (MMX, SSE2, NEON, AltiVec) to accelerate baseline JPEG compression and decompression on x86, x86-64, ARM, and PowerPC systems.
+liblzf               3.6#1            LZF is an extremely fast compression algorithm. It is ideal for applications where you want to save some space but not at the cost of speed.
+liblzma              5.8.4            Compression library with an API similar to that of zlib.
+libmspack            0.11             libmspack is a portable library for some loosely related Microsoft compression formats.
+libnsgif             1.0.0#1          GIF image decompression library written in C
+libogg               1.3.6#1          Ogg is a multimedia container format, and the native file and stream format for the Xiph.org multimedia codecs.
+libsquish            1.15#15          Open source DXT compression library.
+libtheora            1.2.0            Theora is a free and open video compression format from the Xiph.org Foundation.
+libwebp              1.6.0#3          WebP codec: library to encode and decode images in WebP format
+libzip               1.11.4           A C library for reading, creating, and modifying zip archives.
+libzippp             7.1-1.10.1       Simple basic C++ wrapper around the libzip library. It is meant to be a portable and easy-to-use library for ZIP handling
+ls-qpack             2.7.0            QPACK compression library for use with HTTP/3
+lz4                  1.10.0           Lossless compression algorithm, providing compression speed at 400 MB/s per core.
+lzav                 5.17             Fast In-Memory Data Compression Algorithm (inline C/C++)
+lzo                  2.10#9           Lossless data compression library
+lzokay               2023-10-22       lzokay – MIT licensed C++ implementation of LZO compression/decompression algorithm
+minizip              1.3.2            Minizip zip file manipulation library; Deprecated. This feature only exists to support devendoring minizip in vcpkg ports.
+minizip-ng           4.1.0            minizip-ng is a zip manipulation library written in C that is supported on Windows, macOS, and Linux.
+monkeys-audio        10.08#2          Monkey's Audio is an excellent audio compression tool which has multiple advantages over traditional methods. Audio files compressed with it end with .ape extension.
+openctm              1.0.3#3          OpenCTM — the Open Compressed Triangle Mesh file format — is a file format, a software library and a tool set for compression of 3D triangle meshes.
+openh264             2.7.0            OpenH264 is a codec library which supports H.264 encoding and decoding. It is suitable for use in real time applications such as WebRTC.
+openjpeg             2.5.4            OpenJPEG is an open-source JPEG 2000 codec written in C language. It has been developed in order to promote the use of JPEG 2000, a still-image compression standard from the Joint Photographic Experts Group (JPEG). Since April 2015, it is officially recognized by ISO/IEC and ITU-T as a JPEG 2000 Reference Software.
+openzl               0.3.0            Format-aware compression framework delivering high ratios while preserving speed.
+opus                 1.6.1            Totally open, royalty-free, highly versatile audio codec
+qoi                  2026-09-27       The Quite OK Image Format for fast, lossless image compression
+quazip               1.5              Qt/C++ wrapper over minizip
+speex                1.2.1#2          Speex is an Open Source/Free Software patent-free audio compression format designed for speech.
+unarr                1.1.1            A decompression library for rar, tar, zip and 7z archives.
+x264                 0.165.3222       x264 is a free software library and application for encoding video streams into the H.264/MPEG-4 AVC compression format
+zfp                  1.0.1            Zfp is an open source C/C++ library for compressed numerical arrays that support high throughput read and write random access. zfp also supports streaming compression of integer and floating-point data, e.g., for applications that read and write large data sets to and from disk. zfp is primarily written in C and C++ but also includes Python and Fortran bindings.
+zlib                 1.3.2#2          A compression library
+zopfli               1.0.3#4          Zopfli Compression Algorithm compression library programmed in C
+zstd                 1.5.7            Zstandard - Fast real-time compression algorithm
+zxc                  0.15.0           High-performance asymmetric lossless compression library
+zziplib              0.13.80          library providing read access on ZIP-archives

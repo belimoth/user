@@ -1,0 +1,76 @@
+bitserializer        0.85             Multi-format serialization library (JSON, XML, YAML, CSV, MsgPack)
+cereal               1.3.2#1          a header-only C++11 serialization library (built in support for binary, XML and JSon)
+cjson                1.7.19           Ultralightweight JSON parser in ANSI C
+daw-header-libraries 2.136.0          Set of header-only algorithms used in daw-utf8-range and daw-json-link.
+daw-json-link        3.38.1           Perhaps the fastest JSON deserializer/serializer posssible or at least close to it.
+daw-utf-range        2.2.6            Header-only utf8 string range used by daw-json-link. Includes a constexpr/noexcept modified version of utfcpp.
+fast-double-parser   0.8.1            Fast function to parse strings into double (binary64) floating-point values, enforces the RFC 7159 (JSON standard) grammar: 4x faster than strtod
+glaze                9.0.0            One of the fastest JSON libraries in the world. Glaze reads and writes from C++ memory, simplifying interfaces and offering incredible performance.
+hjson-cpp            2.6              Hjson for C++
+jansson              2.15.1           Jansson is a C library for encoding, decoding and manipulating JSON data
+jigson               0.1.3            A simple C++ library designed to facilitate easy mapping from json content to a class model.
+jsmn                 2019-04-27#2     A minimalistic JSON parser in C.
+json-c               0.19-20260627#1  A JSON implementation in C
+json-dto             0.3.4            A small header-only library for converting data between json representation and c++ structs.
+json-glib            1.10.8           Implements a full JSON parser and generator using GLib and GObject, and integrates JSON with GLib data types.
+json-rpc-cxx         0.3.2            A JSON-RPC 2.0 framework implemented in C++17 using the nlohmann's json for modern C++.
+json-schema-validator 2.4.0            C++ library for validating JSON documents based on a JSON Schema. This validator is based on the nlohmann-json library.
+json11               2017-06-20#7     json11 is a tiny JSON library for C++11, providing JSON parsing and serialization.
+json5-parser         1.0.0#7          An enhancement of the JSON Spirit C++ library to understand json5.
+jsoncons             1.9.0            A C++, header-only library for constructing JSON and JSON-like text and binary data formats, with JSON Pointer, JSON Patch, JSON Schema, JSONPath, JMESPath, CSV, MessagePack, CBOR, BSON, UBJSON
+jsoncpp              1.9.6            JsonCpp is a C++ library that allows manipulating JSON values, including serialization and deserialization to and from strings. It can also preserve existing comment in unserialization/serialization steps, making it a convenient format to store user input files.
+jsonfusion           1.1.1            Type-driven JSON/CBOR parser with declarative validation. Header-only C++23 library.
+jsonifier            1.0.2            A few classes for parsing and serializing json - very rapidly.
+jsonnet              0.21.0#1         Jsonnet - The data templating language
+jsonrpcpp            1.4.0            C++ JSON-RPC 2.0 library
+jwt-cpp              0.7.2            A header only library for creating and validating json web tokens in c++
+libxchange           1.3.0            Structured data representation and JSON support for C/C++
+meojson              5.1.2            Next-gen C++ JSON/JSON5 Serialization Engine | Zero Dependency | Header-Only | Unleash JSON Potential
+mysvac-jsonlib       3.0.0            A lightweight and efficient C++20 JSON library.
+nanojsonc            1.3.0            Event-Driven JSON Parser for C
+nlohmann-json        3.12.0#2         JSON for Modern C++
+nyan-lang            0.3.1            nyan is a data description language, It is a mixture of python, json, patch, wml, yaml and some new ideas.
+parson               1.5.3            a lightweight json library written in C
+picojson             1.3.0#3          A header-file-only, JSON parser serializer in C++.
+qtlottie             6.11.2           Lottie is a family of player software for a certain json-based file format for describing 2d vector graphics animations. These files are created/exported directly from After Effects by a plugin called Bodymovin.
+rapidjson            2025-02-26#1     A fast JSON parser/generator for C++ with both SAX/DOM style API <http://rapidjson.org/>
+reflectcpp           0.26.2           A C++ library for serialization and deserialization using reflection. Supports JSON, Avro, BSON, Cap'n Proto, CBOR, CSV, flexbuffers, msgpack, parquet, TOML, UBJSON, XML, YAML.
+retropak             1.0.0            A modern container format for retro software preservation. Provides JSON schema and metadata specification for Retropak software containers.
+rohit-singh-gautam-serializer 2.0.1            C++20 schema compiler and serialization runtime with multi-language output, JSON, binary, Protobuf codecs, managed snapshots, collaboration, and compression.
+sajson               2018-09-21#3     Lightweight, extremely high-performance JSON parser for C++11
+simdjson             5.0.6            An extremely fast JSON library that can parse gigabytes of JSON per second
+staticjson           1.0.0            Fast, direct and static typed parsing of JSON with C++
+taar                 1.1.0            Boost.Taar: a C++20 header-only library for HTTP services on Boost.Asio, Boost.Beast, Boost.JSON and Boost.URL (REST, JSON-RPC, MCP, OpenAPI)
+taocpp-json          1.0.0-beta.14    C++ header-only JSON library
+valijson             1.1.3            Header-only C++ library for JSON Schema validation
+wukong-easy-sdk      0.1.0            C++17 WebSocket JSON-RPC client for WuKongIM
+xpack                1.0.6            Convert C++ struct from/to json/xml
+yajl                 2.1.0#5          Yet Another JSON Library
+yalantinglibs        0.6.1            A Collection of C++20 libraries, include struct_pack, struct_json, struct_xml, struct_yaml, struct_pb, easylog, coro_rpc, coro_http and async_simple
+yyjson               0.13.0           A high performance JSON library written in ANSI C
+alpaca               0.2.1            Alpaca is a serialization library written in C++17 - Pack C++ structs into a compact byte-array without any macros or boilerplate code
+binn                 3.0#3            Binn is a binary data serialization format designed to be compact, fast and easy to use.
+bitsery              5.2.5            Header only C++ binary serialization library
+cista                0.16             Cista is a simple, high-performance, zero-copy C++ serialization & reflection library.
+fastcdr              2.3.6            eProsima FastCDR is a C++ library that provides two serialization mechanisms. One is the standard CDR serialization mechanism, while the other is a faster implementation that modifies the standard.
+flatbuffers          25.12.19         FlatBuffers is a cross platform serialization library architected for maximum memory efficiency. It allows you to directly access serialized data without parsing/unpacking it first, while still having great forwards/backwards compatibility.
+hexi                 1.3.5            Header-only, lightweight C++ library for binary streaming & serialization.
+hps                  2022-01-18       A C++11 High Performance Serialization Library.
+iguana               1.2.0            Header-only C++ serialization library used by Cinatra.
+mas-bandwidth-serialize 1.15.0           A simple bitpacking serializer for C++.
+mcap                 2.2.0            MCAP is a modular, performant, and serialization-agnostic container file format, useful for pub/sub and robotics applications.
+msgpack              9.0.0            MessagePack is an efficient binary serialization format, which lets you exchange data among multiple languages like JSON, except that it's faster and smaller.
+msgpack-c            7.0.1            MessagePack is an efficient binary serialization format, which lets you exchange data among multiple languages like JSON, except that it's faster and smaller.
+msgpack11            0.0.10#4         msgpack11 is a tiny MsgPack library for C++11, providing MsgPack parsing and serialization.This library is inspired by json11.The API of msgpack11 is designed to be similar with json11.
+   Alternative to serialization of concurrent access to parallelized level3 functions.
+protobuf             7.36.2           Google's language-neutral, platform-neutral, extensible mechanism for serializing structured data.
+protobuf-c           1.5.2            This is protobuf-c, a C implementation of the Google Protocol Buffers data serialization format.
+protopuf             3.1.0            A little, highly templated, and protobuf-compatible serialization/deserialization library written in C++20
+sparrow-ipc          2.0.0            C++20 idiomatic APIs for the Apache Arrow Serialization and Interprocess Communication (IPC)
+sratom               0.6.22           Sratom is a library for serialising LV2 atoms to and from RDF, particularly the Turtle syntax.
+swaggercpp           0.4.0            Professional C++23 library for Swagger/OpenAPI parsing, validation, traversal, and serialization.
+thrift               0.25.0           Apache Thrift is a software project spanning a variety of programming languages and use cases. Our goal is to make reliable, performant communication and data serialization across languages as efficient and seamless as possible.
+yas                  7.1.0            Yet Another Serialization is a header only serialization library
+libbson              2.5.7            libbson is a library providing useful routines related to building, parsing, and iterating BSON documents.
+libsonic             0.2.0            Simple library to speed up or slow down speech
+oatpp-mongo          1.3.0#1          Oat++ MongoDB adapter for Oat++ ORM (native client). It contains DTO to BSON mapper plus database driver.

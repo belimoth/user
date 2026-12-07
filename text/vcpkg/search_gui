@@ -1,0 +1,23 @@
+crossguid            2021-10-22#3     CrossGuid is a minimal, cross platform, C++ GUID library.
+elements             2025-11-18#1     Elements is a lightweight, fine-grained, resolution independent, modular GUI library.
+fenster              2024-08-19       The most minimal cross-platform GUI library
+gsl-lite             1.1.1            ISO C++ Core Guidelines Library implementation for C++98, C++11 up
+gtkmm                4.24.0           gtkmm is the official C++ interface for the popular GUI library GTK+.
+guile                3.0.11           GNU's programming and extension language
+guilite              2022-05-05       The smallest header-only GUI library (4 KLOC) for all platforms.
+hello-imgui          1.92.901         Hello ImGui: unleash your creativity in app development and prototyping Note that at least one renderer backend and at least one platform backend must be chosen.
+hikogui              0.8.1#2          A portable, low latency, retained-mode GUI framework written in C++.
+imgui                1.93.0           Bloat-free Immediate Mode Graphical User interface for C++ with minimal dependencies.
+imgui-node-editor    0.9.3#4          Node Editor built using Dear ImGui
+imgui-sfml           3.0#3            ImGui binding for use with SFML
+mygui                3.5.4            Fast, flexible and simple GUI
+nana                 1.7.4#5          Cross-platform library for GUI programming in modern C++ style.
+nanogui              2019-09-23#7     NanoGUI is a minimalistic cross-platform widget library for OpenGL 3.x or higher.
+openigtlink          3.0#4            OpenIGTLink is an open-source network communication interface specifically designed for image-guided interventions.
+pangolin             0.9.5#1          Lightweight GUI Library
+raygui               4.0              A simple and easy-to-use immediate-mode gui library
+sfgui                1.0.1            Simple and Fast Graphical User Interface Library
+tcl                  9.0.3#2          Tcl provides a powerful platform for creating integration applications that tie together diverse applications, protocols, devices, and frameworks. When paired with the Tk toolkit, Tcl provides the fastest and most powerful way to create GUI applications that run on PCs, Unix, and Mac OS X. Tcl can also be used for a variety of web-related tasks and for creating powerful command languages for applications.
+tgui                 1.8.0#2          TGUI is an easy to use, cross-platform, C++ GUI for SFML.
+wxcharts             2022-07-05       Chart controls for the wxWidgets cross-platform GUI library
+wxwidgets            3.3.3#1          Widget toolkit and tools library for creating graphical user interfaces (GUIs) for cross-platform applications. Set WXWIDGETS_USE_STL in a custom triplet to build with the wxUSE_STL build option. Set WXWIDGETS_USE_STD_CONTAINERS in a custom triplet to build with the wxUSE_STD_CONTAINERS build option.

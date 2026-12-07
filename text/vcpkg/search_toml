@@ -1,0 +1,4 @@
+cpptoml              0.1.2            A header-only library for parsing TOML configuration files.
+tinytoml             20240621         A header only C++11 library for parsing TOML.
+toml11               4.4.0            A C++11 header-only toml parser/encoder depending only on C++ standard library.
+tomlplusplus         3.4.0#1          Header-only TOML config file parser and serializer for modern C++.

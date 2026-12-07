@@ -1,0 +1,4 @@
+libosmium            2.23.1           A fast and flexible C++ library for working with OpenStreetMap data
+libosmscout          1.1.1#8          libosmscout offers applications simple, high-level interfaces for offline location and POI lokup, rendering and routing functionalities based on OpenStreetMap (OSM) data.
+osmanip              4.6.1            A cross-platform library for output stream manipulation using ANSI escape sequences.
+readosm              1.1.0a#6         ReadOSM is an open source library to extract valid data from within an Open Street Map input file (.osm or .osm.pbf)

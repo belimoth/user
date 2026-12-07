@@ -1,0 +1,7 @@
+clfft                2.12.2#7         clFFT is an OpenCL 1.2 accelerated Fast Fourier Transform library.
+fftw3                3.3.11           FFTW is a C subroutine library for computing the discrete Fourier transform (DFT) in one or more dimensions, of arbitrary input size, and of both real and complex data (as well as of even/odd data, i.e. the discrete cosine/sine transforms or DCT/DST).
+fftwpp               2019-12-19#2     FFTW++ is a C++ header/MPI transpose for Version 3 of the highly optimized FFTW (https://www.fftw.org) Fourier Transform library.
+kissfft              131.2.0          A Fast Fourier Transform (FFT) library that tries to Keep it Simple, Stupid
+pffft                1.0.0            PFFFT, a pretty fast Fourier Transform.
+simple-fft           2020-06-14#2     Header-only C++ library implementing fast Fourier transform of 1D, 2D and 3D data
+vkfft                1.2.31           Vulkan/CUDA/HIP/OpenCL/Level Zero Fast Fourier Transform library

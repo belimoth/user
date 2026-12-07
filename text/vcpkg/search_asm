@@ -1,0 +1,10 @@
+asmjit               2025-10-13       AsmJit is a lightweight library for machine code generation written in C++ language
+asmtk                2022-11-06#1     Assembler toolkit based on AsmJit
+bddisasm             3.0.1            bddisasm is a fast, lightweight, x86/x64 instruction decoder and emulator.
+libdisasm            0.23#12          x86 Disassembler Library.
+libhsplasma          2025-11-04       Cross-platform Plasma data and network library
+thomasmonkman-filewatch 2023-01-16#2     File watcher in C++.
+vs-yasm              0.5.0#2          Provides Visual Studio integration for the YASM assembler.
+wasmedge             0.13.5#2         WasmEdge is a high-performance WebAssembly runtime for edge computing.
+yasm                 1.3.0#8          Yasm is a complete rewrite of the NASM assembler under the new BSD License.
+yasm-tool-helper     2020-03-11#1     Backfill that depends on yasm:host

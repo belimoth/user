@@ -1,0 +1,99 @@
+grantlee             5.3.1#2          Libraries for text templating with Qt
+itay-grudev-singleapplication 3.5.5            Replacement of QtSingleApplication for Qt 5 and Qt 6 with support for inter-instance communication
+jkqtplotter          2023-10-24#1     A Qt Plotting Library
+kcoreaddons          6.31.0#2         Addons to QtCore
+kddockwidgets        2.5.1            KDAB's Dock Widget Framework for Qt
+kdreports            2.3.0            KD Reports is a Qt tool that lets you easily create printable reports by providing all of the necessary features for a variety of applications.
+kdsoap               2.2.0#1          A Qt-based client-side and server-side SOAP component
+kf5attica            5.116.0          A Qt library that implements the Open Collaboration Services API
+kf5coreaddons        5.116.0          Addons to QtCore
+kf5guiaddons         5.116.0          Addons to QtGui
+kf5itemmodels        5.116.0          Models for Qt Model/View system
+kf5itemviews         5.116.0          Widget addons for Qt Model/View
+kf5widgetsaddons     5.116.0          Addons to QtWidgets
+kguiaddons           6.31.0#1         Addons to QtGui
+kitemmodels          6.31.0#1         Models for Qt Model/View system
+kitemviews           6.31.0#1         Widget addons for Qt Model/View
+kwidgetsaddons       6.31.0#2         Addons to QtWidgets
+mosquitto            2.0.22#1         Mosquitto is an open source message broker that implements the MQ Telemetry Transport protocol versions 3.1 and 3.1.1, MQTT provides a lightweight method of carrying out messaging using a publish/subscribe model, This makes it suitable for machine to machine messaging such as with low power sensors or mobile devices such as phones, embedded computers or microcontrollers like the Arduino
+mqtt-cpp             13.2.3           Header-only MQTT client/server for C++14 based on Boost.Asio.
+osg-qt               Qt5#3            osgQt - Qt project for making use of OpenSceneGraph(OSG)
+paho-mqtt            1.3.16#1         Paho project provides open-source client implementations of MQTT and MQTT-SN messaging protocols aimed at new, existing, and emerging applications for the Internet of Things
+paho-mqttpp3         1.6.0#1          Paho project provides open-source C++ wrapper for Paho C library
+polkit-qt-1          0.201.1          Qt6 wrapper around polkit-1
+ptyqt                0.7.1            PtyQt - C++ library for work with PseudoTerminals
+qcustomplot          2.1.1#2          QCustomPlot is a Qt C++ widget for plotting and data visualization.
+qgis-o2              1.1              OAuth 2.0 for Qt
+qhttpengine          1.0.2#1          HTTP server for Qt applications
+qlementine           1.4.2#1          Modern QStyle for desktop Qt6 applications.
+qlementine-icons     1.15.0           Modern icon set for desktop Qt applications.
+qscintilla           2.14.1#1         QScintilla is a port to Qt of the Scintilla editing component. Features syntax highlighting, code-completion and much more (Barebone build without python bindings (missing dependeny PyQt) and without QtDesigner plugin)
+qt                   6.11.2           A cross-platform application and UI framework.
+qt-advanced-docking-system 4.5.0            Create customizable layouts using an advanced window docking system similar to what is found in many popular IDEs such as Visual Studio
+qt5                  5.15.19          A cross-platform application and UI framework.
+qt5-androidextras    5.15.19          The Qt Android Extras module provided a set of classes and functions that were specific to Android applications written with Qt. This module helped developers to integrate various Android-specific features and services into their Qt applications.
+qt5-base             5.15.19#1        Qt Base provides the basic non-GUI functionality required by all Qt applications.
+qt5-charts           5.15.19          The Qt Charts module provides a set of easy to use chart components.
+qt5-connectivity     5.15.19          The Qt Connectivity module provides access to Bluetooth and NFC hardware.
+qt5-declarative      5.15.19#1        Qt Declarative (Quick 2)
+qt5-doc              5.15.19          The Qt documentation.
+qt5-gamepad          5.15.19          Qt Gamepad is an add-on library that enables Qt applications to support the use of gamepad hardware and in some cases remote control equipment.
+qt5-imageformats     5.15.19          The Qt Image Formats add-on module provides optional support for other image file formats.
+qt5-location         5.15.19#2        The Qt Location API helps you create viable mapping solutions using the data available from some of the popular location services.
+qt5-macextras        5.15.19          Qt Mac Extras provide classes and functions that enable you to use miscellaneous functionality specific to the macOS and iOS operating systems.
+qt5-mqtt             5.15.17          Qt MQTT enables you to create applications and devices that can communicate over the MQ telemetry transport (MQTT) protocol.
+qt5-networkauth      5.15.19          Qt Network Authorization provides a set of APIs that enable Qt applications to obtain limited access to online accounts and HTTP services without exposing users' passwords.
+qt5-purchasing       5.15.19          Qt Purchasing is an add-on library that enables Qt applications to support in-app purchases. It is a cross-platform library that currently supports purchases made to the Mac App Store on OS X, App Store on iOS, and Google Play on Android.
+qt5-quickcontrols    5.15.19          The Qt Quick Controls module provides a set of controls that can be used to build complete interfaces in Qt Quick.
+qt5-quickcontrols2   5.15.19          Qt Quick Controls provides a set of controls that can be used to build complete interfaces in Qt Quick.
+qt5-quicktimeline    5.15.19          The Qt Quick Timeline module enables keyframe-based animations and parameterization.
+qt5-remoteobjects    5.15.19          Qt Remote Objects (QtRO) is an Inter-Process Communication (IPC) module developed for Qt. This module extends Qt's existing functionalities to enable information exchange between processes or computers, easily.
+qt5-sensors          5.15.19          The Qt Sensors API provides access to sensor hardware via QML and C++ interfaces. The Qt Sensors API also provides a motion gesture recognition API for devices.
+qt5-serialbus        5.15.19          The Qt Serial Bus API provides classes and functions to access the various industrial serial buses and protocols, such as CAN, ModBus, and others.
+qt5-serialport       5.15.19          Qt5 Serial Port - provides access to hardware and virtual serial ports
+qt5-speech           5.15.19          The Qt Speech module enables a Qt application to support accessibility features such as text-to-speech, which is useful for end-users who are visually challenged or cannot access the application for whatever reason.
+qt5-svg              5.15.19          Qt SVG provides classes for rendering and displaying SVG drawings in widgets and on other paint devices.
+qt5-tools            5.15.19          A collection of tools and utilities that come with the Qt framework to assist developers in the creation, management, and deployment of Qt applications.
+qt5-translations     5.15.19          Qt translations.
+qt5-wayland          5.15.19          QtWayland is a Qt 5 module that wraps the functionality of Wayland.
+qt5-websockets       5.15.19          The Qt WebSockets module provides C++ and QML interfaces that enable Qt applications to act as a server that can process WebSocket requests, or a client that can consume data received from the server, or both.
+qt5-x11extras        5.15.19          Qt X11 Extras enables the Qt programmer to write applications for the Linux/X11 platform.
+qt5compat            6.11.2           The Qt 5 Core Compat module contains the Qt 5 Core APIs that were removed in Qt 6. The module facilitates the transition to Qt 6.
+qtactiveqt           6.11.2           ActiveQt
+qtapplicationmanager 6.11.2           Qt component for application lifecycle management
+qtbase               6.11.2           Qt Base (Core, Gui, Widgets, Network, ...)
+qtcharts             6.11.2           The Qt Charts module provides a set of easy-to-use chart components. It uses the Qt Graphics View Framework to integrate charts with modern user interfaces.
+qtcoap               6.11.2           Qt CoAP implements the client side of CoAP.
+qtconnectivity       6.11.2           The Qt Connectivity module provides access to Bluetooth and NFC hardware.
+qtdeclarative        6.11.2           Qt Declarative (Quick 2)
+qtdeviceutilities    6.11.2           Qt Device Utilities provides functionality that is useful for controlling settings in embedded applications.
+qtdoc                6.11.2           The Qt documentation.
+qthttpserver         6.11.2           Qt HTTP Server supports building HTTP server functionality into an application.
+qtimageformats       6.11.2           The Qt Image Formats add-on module provides optional support for other image file formats.
+qtinterfaceframework 6.11.2           The Qt Interface Framework module provides both the tools and the core APIs, for you to implement Middleware APIs, Middleware Back ends, and Middleware Services.
+qtkeychain           0.17.0#1         (Unaffiliated with Qt) Platform-independent Qt5 API for storing passwords securely
+qtkeychain-qt6       0.17.0#1         (Unaffiliated with Qt) Platform-independent Qt6 API for storing passwords securely
+qtlanguageserver     6.11.2           An implementation of the Language Server Protocol.
+qtlocation           6.11.2           The Qt Location API helps you create viable mapping solutions using the data available from some of the popular location services.
+qtmqtt               6.11.2           The Qt MQTT module provides a standard compliant implementation of the MQTT protocol specification.
+qtnetworkauth        6.11.2           Qt Network Authorization provides a set of APIs that enable Qt applications to obtain limited access to online accounts and HTTP services without exposing users' passwords.
+qtopcua              6.11.2           The Qt OPC UA module implements a Qt API to interact with OPC UA on top of a 3rd party OPC UA stack.
+qtpositioning        6.11.2           The Qt Positioning API provides positioning information via QML and C++ interfaces.
+qtquickeffectmaker   6.11.2           Qt Quick Effect Maker is a tool for creating shader effects for Qt Quick with high productivity and performance.
+qtquicktimeline      6.11.2           The Qt Quick Timeline module enables keyframe-based animations and parameterization.
+qtremoteobjects      6.11.2           Qt Remote Objects (QtRO) is an Inter-Process Communication (IPC) module developed for Qt. This module extends Qt's existing functionalities to enable information exchange between processes or computers, easily.
+qtsensors            6.11.2           The Qt Sensors API provides access to sensor hardware via QML and C++ interfaces. The Qt Sensors API also provides a motion gesture recognition API for devices.
+qtserialbus          6.11.2           The Qt Serial Bus API provides classes and functions to access the various industrial serial buses and protocols, such as CAN, ModBus, and others.
+qtserialport         6.11.2           Qt Serial Port provides basic functionality for configuration, I/O operations, and getting and setting the control signals of the RS-232 pinouts.
+qtshadertools        6.11.2           The Qt Shader Tools module is designed to provide a set of tools and utilities to work with graphics shaders.
+qtspeech             6.11.2#1         The Qt Speech module enables a Qt application to support accessibility features such as text-to-speech, which is useful for end-users who are visually challenged or cannot access the application for whatever reason.
+qtsvg                6.11.2           Qt SVG provides classes for rendering and displaying SVG drawings in widgets and on other paint devices.
+qttools              6.11.2           A collection of tools and utilities that come with the Qt framework to assist developers in the creation, management, and deployment of Qt applications.
+qttranslations       6.11.2           Qt translations.
+qtwayland            6.11.2           A toolbox for making Qt based Wayland compositors
+qtwebsockets         6.11.2           The Qt WebSockets module provides C++ and QML interfaces that enable Qt applications to act as a server that can process WebSocket requests, or a client that can consume data received from the server, or both.
+qzxing               3.3.0            Qt/QML wrapper library for the ZXing library. 1D/2D barcode image processing library.
+rxqt                 d0b1535#1        The Reactive Extensions for Qt.
+simonbrunel-qtpromise 0.7.0#1          Promises/A+ implementation for Qt/C++
+tinyorm              0.38.1           Modern C++ ORM library for Qt framework
+wolfmqtt             1.21.0           MQTT library used with wolfSSL library for many platforms
