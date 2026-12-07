@@ -22,6 +22,8 @@ function windows_info (
 	set +o errexit
 	set -o xtrace
 
+	powershell get-appxpackage
+
 	npm list
 	pip list
 	scoop list
