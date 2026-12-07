@@ -8,13 +8,91 @@ function reg {
 # NOTE don't actually reg git it messes up the module
 # reg git    git.git
 
-reg ahk        autohotkey.autohotkey
-reg discord    discord.discord
-reg itch       itchio.itch
-reg openal     creativetechnology.openal
-reg pd         millerpuckette.puredata
-reg pm         moonchildproductions.palemoon
-reg ps         microsoft.powershell
-reg python     python.python.3.14
-reg vscode     microsoft.vscode
-reg windirstat windirstat.windirstat
+reg ahk    autohotkey.autohotkey
+reg ps     microsoft.powershell
+reg python python.python.3.14
+
+# app
+
+reg 7zip        7zip.7zip
+reg blender     blenderfoundation.blender
+reg gimp        gimp.gimp.3
+reg inkscape    inkscape.inkscape
+reg irfanview   irfanskiljan.irfanview
+reg pdn         dotpdn.paintdotnet
+reg qbittorrent qbittorrent.qbittorrent
+reg vlc         videolan.vlc
+
+# app - admin
+
+reg windirstat   windirstat.windirstat
+reg powertoys    microsoft.powertoys
+reg sysinternals microsoft.sysinternals.suite
+
+# app - browser
+
+reg pm moonchildproductions.palemoon
+
+# app - cad
+
+reg freecad  freecad.freecad
+reg librecad librecad.librecad
+reg openscad openscad.openscad
+
+# app - chat
+
+reg discord discord.discord
+reg slack   slacktechnologies.slack
+
+# app - code
+
+reg vscode    microsoft.visualstudiocode
+reg vscodecli microsoft.visualstudiocode.cli
+reg vscodium  vscodium.vscodium
+
+# app - code - game
+
+reg godot godotengine.godotengine
+reg unity unity.unityhub
+
+# app - code - music
+
+reg pd   millerpuckette.puredata
+reg pd64 millerpuckette.pd64
+
+# app - media
+
+reg spotify spotify.spotify
+
+# app - media - game
+
+reg steam valve.steam
+reg itch  itchio.itch
+
+# app - user
+
+reg bitwarden bitwarden.bitwarden
+
+# cli
+
+reg cloc   aldanial.cloc
+reg cmake  kitware.cmake
+reg ffmpeg gyan.ffmpeg
+reg pandoc johnmacfarlane.pandoc
+reg xxhsum cyan4973.xxhsum
+
+# cli - get
+
+reg choco chocolatey.chocolatey
+reg curl  curl.curl
+reg wget  jernejsimoncic.wget
+reg ytdlp yt-dlp.yt-dlp
+
+# driver
+
+reg openal  creativetechnology.openal
+
+# driver - input
+
+reg hidhide  nefarius.hidhide
+reg vigembus vigem.vigembus
