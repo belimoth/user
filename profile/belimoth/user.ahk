@@ -1,5 +1,11 @@
 ﻿#Requires AutoHotkey v2.0
 
+#HotIf WinActive( "ahk_exe msedge.exe" )
+
+^n::Send "^t"
+
+#HotIf
+
 #HotIf !WinActive( "ahk_exe code.exe" )
 
 $`:: {
