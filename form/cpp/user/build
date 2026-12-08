@@ -1,9 +1,0 @@
-#!/bin/bash
-
-set -o errexit
-
-rm --recursive --force /a/void/build
-mkdir --parents        /a/void/build
-cd                     /a/void/build
-
-clang -Wall -Wextra /a/code/main.cpp --output main.exe

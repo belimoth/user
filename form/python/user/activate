@@ -1,6 +1,0 @@
-#!/bin/bash
-
-[[ -d "void/venv" ]] || { echo "error: venv not initialized; run 'install'"; exit 1; }
-
-# shellcheck disable=SC1091
-source void/venv/shell/activate

@@ -1,7 +1,0 @@
-#!/bin/bash
-
-set -o errexit
-
-[[ -d /a/void/vcpkg ]] || git clone git@github.com:microsoft/vcpkg.git /a/void/vcpkg && cd $_ && ./bootstrap-vcpkg.sh -disableMetrics
-
-vcpkg install fmt

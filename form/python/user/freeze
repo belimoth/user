@@ -1,5 +1,0 @@
-#!/bin/bash
-
-user/activate
-python --version > runtime.txt
-pip freeze       > requirements-full.txt

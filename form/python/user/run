@@ -1,4 +1,0 @@
-#!/bin/bash
-
-user/activate
-python main.py
