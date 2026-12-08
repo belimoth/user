@@ -2,13 +2,13 @@
 
 set -o allexport
 
-alias gh="GH_TOKEN=$GITHUB_TOKEN gh"
+# alias gh="GH_TOKEN=$GITHUB_TOKEN gh"
 
-has gh || {
+function get_gh {
 	use get_scoop
 	scoop install gh
 
-	set +o errexit
+	local -; set +o errexit
 
 	copilot -i uninstall
 	gh copilot --remove
@@ -19,8 +19,14 @@ has gh || {
 	gh config set telemetry disabled
 }
 
-function hub_new {
-	return 1
+function has_gh {
+	command -v gh  >/dev/null 2>&1 || return 1
+	gh auth status >/dev/null 2>&1 || return 1
+	return 0
+}
+
+has gh && function hub_new {
+	echo hub new todo
 }
 
 function hub_url {
