@@ -1,0 +1,14 @@
+#!/bin/bash
+
+echo                                                       | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35  > ~/desktop/text/code/belimoth.github.com.txt
+gh repo list belimoth --no-archived --visibility public    | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35 >> ~/desktop/text/code/belimoth.github.com.txt
+echo                                                       | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35 >> ~/desktop/text/code/belimoth.github.com.txt
+gh repo list belimoth --no-archived --visibility private   | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35 >> ~/desktop/text/code/belimoth.github.com.txt
+echo                                                       | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35 >> ~/desktop/text/code/belimoth.github.com.txt
+gh repo list belimoth --archived                           | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35 >> ~/desktop/text/code/belimoth.github.com.txt
+echo                                                       | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35 >> ~/desktop/text/code/belimoth.github.com.txt
+gh repo list subhelion --no-archived  --visibility public  | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35 >> ~/desktop/text/code/belimoth.github.com.txt
+echo                                                       | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35 >> ~/desktop/text/code/belimoth.github.com.txt
+gh repo list subhelion --no-archived  --visibility private | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35 >> ~/desktop/text/code/belimoth.github.com.txt
+echo                                                       | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35 >> ~/desktop/text/code/belimoth.github.com.txt
+gh repo list subhelion --archived                          | sed "s/\t\t/\t/g" | sed "s/private, archived/archive/g" | expand --tabs 29,35 >> ~/desktop/text/code/belimoth.github.com.txt
