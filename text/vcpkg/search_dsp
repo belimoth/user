@@ -1,4 +1,0 @@
-iowa-hills-dsp       0.1.0            A platform-independent C/C++ library with many DSP (digital signal processing) functions, amongst also FIR and IIR filter design - but also FFT, DFT, Goertzel and Windowing functions.
-kfr                  6.3.1            Fast, modern C++ DSP framework.
-liquid-dsp           1.8.3            Digital signal processing library for software-defined radios.
-speexdsp             1.2.1#1          A patent-free, Open Source/Free Software DSP library.

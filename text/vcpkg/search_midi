@@ -1,8 +1,0 @@
-libadlmidi           1.6.2.1          libADLMIDI is a free Software MIDI synthesizer library with OPL3 emulation
-libmidi2             0.20             General purpose Midi 2 library for bytestream conversions and midi-ci
-libopnmidi           1.5.1#2          libOPNMIDI is a free Software MIDI synthesizer library with OPN2 (YM2612) and OPNA (YM2608) emulation
-libremidi            5.4.3            A modern C++ MIDI real-time & file I/O library
-portsmf              239              Portsmf is 'Port Standard MIDI File', a cross-platform, C++ library for reading and writing Standard MIDI Files.
-sonivox              4.0.2            Software MIDI synthesizer evolved from the AOSP 'platform_external_sonivox' project to use it outside of Android. Uses embedded samples allowing also SF2 and DLS files. Plays MID, XMF, and RMI files.
-wildmidi             0.4.6#1          MIDI software synthesizer library.
-wolf-midi            1.0.1            A lightweight MIDI file read-write library.

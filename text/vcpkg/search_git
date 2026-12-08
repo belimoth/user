@@ -1,7 +1,0 @@
-engitsdatalib        1.0.1            C++ data structures, geometry, interpolation, and numerical utilities from enGits
-libdc1394            2.2.7            libdc1394 is a library that provides a complete high level application programming interface (API) for developers who wish to control IEEE 1394 based cameras that conform to the 1394-based Digital Camera Specifications (also known as the IIDC or DCAM Specifications).
-libgit2              1.9.7            A C library implementing the Git core methods with a solid API
-libpmemobj-cpp       1.13.0#1         C++ bindings for libpmemobj (https://github.com/pmem/pmdk)
-mman                 git-f5ff813#5    A light implementation of the mmap functions for MinGW.
-mpss                 2.1.1            A multi-platform C++ library for hardware-backed digital signature key storage and signing.
-sassc                3.6.2#2          SassC is a wrapper around libsass (http://github.com/sass/libsass) used to generate a useful command-line application that can be installed and packaged for several operating systems.

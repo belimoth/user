@@ -1,6 +1,0 @@
-cpp-smtpclient-library 1.1.14           An SMTP client library built in C++ that support authentication and secure connections
-cyrus-sasl           2.1.28#5         Cyrus SASL is an implementation of SASL that makes it easy for application developers to integrate authentication mechanisms into their application in a generic way.
-gsasl                2.2.2#1          Simple Authentication and Security Layer framework and a few common SASL mechanisms
-kauth                6.31.0#2         Execute actions as privileged user
-libxau               1.0.12#2         Functions for handling Xauthority files and entries.
-polkit               124              PolicyKit authorization libraries
