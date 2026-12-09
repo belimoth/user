@@ -1,5 +1,7 @@
 #!/bin/bash
 
+set -o errexit
+
 [[ -z $1 ]] && {
 	code
 	exit
@@ -15,6 +17,24 @@
 	cd $user_path/user
 	code . --reuse-window
 	exit
+}
+
+[[ $1 == "new" ]] && {
+	shift
+
+	[[ -z "$1" ]] && err todo 1
+
+	[[ $1 == $user_name ]] && {
+		shift
+
+		[[ -z "$1" ]] && err todo 2
+	}
+
+	[[ -d $user_path/code/$1 ]] && err project $1 exists
+
+	# cd $user_path/code
+	# code . --reuse-window
+	# exit
 }
 
 code_edit $@
