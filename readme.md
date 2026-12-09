@@ -45,9 +45,14 @@ This is the [SUBHELION SOCIETY](https://subhelion.com) collaborative user script
 |        | Privides `home`, `open`, `size`, `view`, and `sync`                                                             |
 |        | Maps `drop`,`list`,  `pull`, `push`, and `save` to their `code_`, `data_`, and `file_` equivalents contextually |
 |        |                                                                                                                 |
-| `form` | Contains templates for new code projects                                                                        |
-| `help` | Generates and navigates `html` help files                                                                       |
 | `hub`  | Provides `hub_url` and `hub_new`                                                                                |
+
+#### Modules in other repos
+
+|        |                                           |
+|--------|-------------------------------------------|
+| `form` | Contains templates for new code projects  |
+| `help` | Generates and navigates `html` help files |
 
 ### Installation
 
@@ -129,28 +134,45 @@ Mounts code projects to the `A:` drive with `subst`.
 
 #### `code`
 
-|            |    |
-|------------|----|
-| `use code` | -- |
-|            |    |
+|             |    |
+|-------------|----|
+| `use code`  | -- |
+|             |    |
+| `code_drop` | -- |
+| `code_list` | -- |
+| `code_pull` | -- |
+| `code_push` | -- |
+| `code_save` | -- |
 
 #### `data`
 
-|            |    |
-|------------|----|
-| `use data` | -- |
+|             |    |
+|-------------|----|
+| `use data`  | -- |
+|             |    |
+| `data_drop` | -- |
+| `data_list` | -- |
+| `data_pull` | -- |
+| `data_push` | -- |
+| `data_save` | -- |
 
 #### `file`
 
-|            |    |
-|------------|----|
-| `use file` | -- |
+|             |    |
+|-------------|----|
+| `use file`  | -- |
+|             |    |
+| `file_drop` | -- |
+| `file_list` | -- |
+| `file_pull` | -- |
+| `file_push` | -- |
+| `file_save` | -- |
 
 #### `form`
 
-|            |  |
-|------------|--|
-| `use file` |  |
+|            |    |
+|------------|----|
+| `use form` | -- |
 
 ### Modules, easy
 
@@ -160,9 +182,11 @@ Mounts code projects to the `A:` drive with `subst`.
 
 #### Commands, `easy/list`
 
-|        |               |
-|--------|---------------|
-| `list` | List projects |
+|            |                         |
+|------------|-------------------------|
+| `list`     | List current project    |
+| `list`     | List all local projects |
+| `list all` | List all projects       |
 
 #### Commands, `easy/drop`, `easy/save`
 
@@ -176,30 +200,38 @@ Mounts code projects to the `A:` drive with `subst`.
 |               |                                     |
 |---------------|-------------------------------------|
 | `pull`        | Pull the current project from hub   |
+|               |                                     |
 | `pull <slug>` | Pull the specified project from hub |
+|               |                                     |
 | `push`        | Push the current project to hub     |
 | `sync`        | Sync the current project with hub   |
 
 #### Commands, `easy/edit`
 
-|               |                                                        |
-|---------------|--------------------------------------------------------|
-| `edit`        | Run the editor                                         |
-| `edit code`   | Edit all projects at once                              |
-| `edit user`   | Edit this repo                             |
-| `edit <slug>` | Pull if necessary, and then edit the specified project |
+|                                 |                                                        |
+|---------------------------------|--------------------------------------------------------|
+| `edit`                          | Run the editor                                         |
+|                                 |                                                        |
+| `edit <slug>`                   | Pull if necessary, and then edit the specified project |
+| `edit code`                     | Edit all projects at once                              |
+| `edit new`                      | Edit a new untitled project                            |
+| `edit new <slug>`               | Edit a new personal project                            |
+| `edit new <user> <team> <name>` | Edit a new private project                             |
+| `edit user`                     | Edit this repo                                         |
 
-#### Commands, other
+#### Commands, `easy`, other
 
 |                  |                                                                   |
 |------------------|-------------------------------------------------------------------|
 | `home`           | Navigate to the home folder                                       |
 |                  |                                                                   |
-|                  |                                                                   |
 | `open`           | Run the browser                                                   |
+|                  |                                                                   |
 | `open <command>` | Run the browser version of a command instead of the shell version |
 |                  |                                                                   |
 | `size`           | Size the current project                                          |
+|                  |                                                                   |
+| `size <command>` | Dry run a command and report on the size impact                   |
 | `size <slug>`    | Size the specified project                                        |
 | `size all`       | Size all projects                                                 |
 | `size total`     | Size total system footprint                                       |
@@ -264,11 +296,34 @@ void main_exit();
 void main_midi( midi_event event );
 ```
 
+### Feature Progress
+
+| EARLY | ALPHA | BRAVO | PRIME | SUPER | ADMIN |
+|-------|-------|-------|-------|-------|-------|
+|       |       |       |       |       |       |
+|       |       |       |       |       |       |
+|       |       |       |       |       |       |
+|       |       |       |       |       |       |
+|       |       |       |       |       |       |
+|       |       |       |       |       |       |
 
 ## Users
 
 ```
 belimoth
-spnoodle
-subhelion
 ```
+
+### User Progress
+
+| EARLY          | ALPHA          | BRAVO          | PRIME          | SUPER          | ADMIN          |
+|----------------|----------------|----------------|----------------|----------------|----------------|
+|                |                |                |                |                | `belimoth`     |
+| `xxxxxxxxxxxx` | `xxxxxxxxxxxx` | `xxxxxxxxxxxx` | `xxxxxxxxxxxx` | `xxxxxxxxxxxx` | `xxxxxxxxxxxx` |
+| `subhelion`    |                |                |                |                |                |
+| `capntastic`   |                |                |                |                |                |
+| `mithraea`     |                |                |                |                |                |
+|                | `shrugseph`    |                |                |                |                |
+|                |                | `spnoodle`     |                |                |                |
+|                | `tegiminis`    |                |                |                |                |
+|                | `voidshaper`   |                |                |                |                |
+|                | `yricher`      |                |                |                |                |
