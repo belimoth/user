@@ -4,6 +4,8 @@ set -o allexport
 
 # global settings
 
+NO_COLOR=1
+
 alias dit=edit
 alias ls="ls -1"
 alias md="mkdir --parents"
