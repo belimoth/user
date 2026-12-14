@@ -4,6 +4,8 @@ This is the [SUBHELION SOCIETY](https://subhelion.com) collaborative user script
 
 ## Intro
 
+todo
+
 ### Included
 
 #### Base commands
@@ -239,79 +241,9 @@ Mounts code projects to the `A:` drive with `subst`.
 | `view`           | Run the explorer                                                  |
 |                  |                                                                   |
 
-## Help, `form`
-
-This is the [SUBHELION SOCIETY](https://subhelion.com) collaborative code project template library.
-
-### Included
-
-```
-base
-cpp
-cpp_msvc
-cpp_mvsc_cmd
-cpp_vcpkg
-cpp_win32
-cpp_win32_dx11
-cpp_win32_nocrt
-```
-
-#### shell (WIP)
-
-```sh
-# (re)start code with tools
-start
-
-# install vcpkg
-vcpkg
-
-# install dependencies with vcpkg
-install
-
-# rebuild void/vend
-vend
-
-# building
-
-build
-
-# running
-
-run
-run --debug
-run --headless
-```
-
-### API (WIP)
-
-```
-void main_init();
-void main_size();
-void main_idle();
-void main_start();
-void main_step();
-void main_draw();
-void main_on_system_event( app_system_event );
-void main_exit();
-void main_midi( midi_event event );
-```
-
 ### Feature Progress
 
-| EARLY | ALPHA | BRAVO | PRIME | SUPER | ADMIN |
-|-------|-------|-------|-------|-------|-------|
-|       |       |       |       |       |       |
-|       |       |       |       |       |       |
-|       |       |       |       |       |       |
-|       |       |       |       |       |       |
-|       |       |       |       |       |       |
-|       |       |       |       |       |       |
-
-## Users
-
-```
-belimoth
-```
+TODO
 
 ### User Progress
 
@@ -327,3 +259,11 @@ belimoth
 |                | `tegiminis`    |                |                |                |                |
 |                | `voidshaper`   |                |                |                |                |
 |                | `yricher`      |                |                |                |                |
+| `xxxxxxxxxxxx` | `xxxxxxxxxxxx` | `xxxxxxxxxxxx` | `xxxxxxxxxxxx` | `xxxxxxxxxxxx` | `xxxxxxxxxxxx` |
+| `public`       |                |                |                |                |                |
+
+## Users
+
+```
+belimoth
+```
