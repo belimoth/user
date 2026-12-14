@@ -1,0 +1,8 @@
+#!/bin/bash
+
+function reg {
+	eval "function get_$1 { gem install ${2:-$1}; }"
+	eval "function use_$1 { has $1 || get_$1; }"
+}
+
+reg neocities

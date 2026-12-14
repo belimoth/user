@@ -18,11 +18,120 @@ function reg {
 	eval "function use_$1 { has $1 || get_$1; }"
 }
 
+# NOTE already installed or handled by winget
+#
+# reg git    git.git
+#
+# reg ahk    autohotkey.autohotkey
+# reg ps     microsoft.powershell
+# reg python python.python.3.14
+
+# MAIN
+
 reg 7zip
 reg aws
 reg cloc
-reg gh
+reg curl
+reg ffmpeg
+reg imagemagick
 reg shellcheck
 reg wget
 reg ytdlp yt-dlp
 reg zip
+
+# EXTRAS
+
+# app
+
+reg blender
+reg gimp
+reg inkscape
+reg irfanview
+reg pdn paint.net
+reg qbittorrent
+reg vlc
+
+# app - admin
+#
+# reg opautoclick  opautoclicker.opautoclicker
+# reg powertoys    microsoft.powertoys
+# reg sysinternals microsoft.sysinternals.suite
+# reg windirstat   windirstat.windirstat
+
+# app - browser
+#
+# reg pm moonchildproductions.palemoon
+
+# app - cad
+#
+# reg freecad  freecad.freecad
+# reg librecad librecad.librecad
+# reg openscad openscad.openscad
+
+# app - chat
+#
+# reg discord discord.discord
+# reg slack   slacktechnologies.slack
+
+# app - code
+#
+# reg vscode    microsoft.visualstudiocode
+# reg vscodecli microsoft.visualstudiocode.cli
+# reg vscodium  vscodium.vscodium
+
+# app - code - game
+#
+# reg godot godotengine.godotengine
+# reg unity unity.unityhub
+
+# app - code - music
+#
+# reg pd   millerpuckette.puredata
+# reg pd64 millerpuckette.pd64
+
+# app - media
+#
+# reg spotify spotify.spotify
+
+# app - media - game
+#
+# reg steam valve.steam
+# reg itch  itchio.itch
+
+# app - user
+#
+# reg bitwarden bitwarden.bitwarden
+
+# cli
+#
+# reg cloc   aldanial.cloc
+# reg cmake  kitware.cmake
+# reg ffmpeg gyan.ffmpeg
+# reg pandoc johnmacfarlane.pandoc
+# reg xxhsum cyan4973.xxhsum
+
+# cli - get
+#
+# reg choco chocolatey.chocolatey
+# reg curl  curl.curl
+# reg wget  jernejsimoncic.wget
+# reg ytdlp yt-dlp.yt-dlp
+
+# cli - service, code
+
+# todo see hub
+#
+# reg gh github.cli
+
+# note missing
+#
+# reg gt
+
+# driver
+#
+# reg openal creativetechnology.openal
+
+# driver - input
+#
+# reg hidhide  nefarius.hidhide
+# reg vigembus vigem.vigembus

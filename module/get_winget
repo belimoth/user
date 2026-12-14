@@ -1,16 +1,20 @@
 #!/bin/bash
 
 function reg {
+	[[ $( type -t "use_$1" ) == function ]] && return
 	eval "function get_$1 { winget install --source winget --id $2; }"
 	eval "function use_$1 { has $1 || get_$1; }"
 }
 
 # NOTE don't actually reg git it messes up the module
-# reg git    git.git
+#
+# reg git git.git
 
 reg ahk    autohotkey.autohotkey
 reg ps     microsoft.powershell
 reg python python.python.3.14
+
+reg msvc Microsoft.VisualStudio.BuildTools
 
 # app
 
@@ -25,9 +29,10 @@ reg vlc         videolan.vlc
 
 # app - admin
 
-reg windirstat   windirstat.windirstat
+reg opautoclick  opautoclicker.opautoclicker
 reg powertoys    microsoft.powertoys
 reg sysinternals microsoft.sysinternals.suite
+reg windirstat   windirstat.windirstat
 
 # app - browser
 
@@ -88,11 +93,23 @@ reg curl  curl.curl
 reg wget  jernejsimoncic.wget
 reg ytdlp yt-dlp.yt-dlp
 
+# cli - service, code
+
+# todo see hub
+# reg gh github.cli
+
+# note missing
+# reg gt
+
 # driver
 
-reg openal  creativetechnology.openal
+reg openal creativetechnology.openal
 
 # driver - input
 
 reg hidhide  nefarius.hidhide
 reg vigembus vigem.vigembus
+
+# lib
+
+reg ruby RubyInstallerTeam.Ruby.4.0
