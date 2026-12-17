@@ -4,6 +4,10 @@ set -o errexit
 
 alias md="mkdir --parents"
 
+function md {
+	mkdir --parents "$@"
+}
+
 function reg {
 	[[ -d ~/desktop/$1 ]] || md ~/desktop/$1
 }
