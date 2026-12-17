@@ -1,0 +1,99 @@
+#!/bin/bash
+
+# zach
+#
+# aws configure list-profiles
+#
+# belimoth.com
+# default
+# subhelion.com
+# data.subhelion.com
+
+# aws --profile default iam list-users --output text --query "Users[].UserName|sort(@)" | sed "s|\s\+|\n|g"
+
+# result
+#
+# belimoth.com
+# belimoth.subhelion.com
+# home.archive
+# mithraea.subhelion.com
+
+# echo
+
+# aws --profile default s3api list-buckets --output text --query "Buckets[].Name|sort(@)" | sed "s|\s\+|\n|g"
+
+# result
+#
+# cafe.belimoth.com
+# cafe.subhelion.com
+# data.subhelion.com
+# home-zach-and-kelsey
+# subhelion.com
+# www.belimoth.com
+# www.subhelion.com
+
+# echo
+
+# aws --profile default cloudfront list-distributions --output text
+
+# aws --profile default route53 list-hosted-zones --output text --query "HostedZones[].Name" | sed "s|\s\+|\n|g"
+
+# result
+#
+# belimoth.com.
+# subhelion.com.
+
+aws --profile default route53 list-resource-record-sets
+
+function site_new {
+	local -; set -o errexit
+	[[ -z $1 ]] && err
+
+	echo $1
+
+	# aws --profile default s3api head-bucket --bucket $1 >/dev/null 2>&1 && err site $1 already exists
+	# aws --profile default s3 mb s3://$1 --region us-west-2
+	# aws --profile default s3 website s3://$1 --index-document index.html --error-document error.html
+
+	did=$( aws --profile default cloudfront create-distribution --origin-domain-name $1.s3.amazonaws.com --output text --query "Distribution.Id" )
+	arn=$( aws --profile default cloudfront get-distribution --id $did --output text --query "Distribution.ARN" )
+	ddn=$( aws --profile default cloudfront get-distribution --id $did --output text --query "Distribution.DomainName" )
+
+	echo $did
+	echo $arn
+	echo $ddn
+
+	aws --profile default cloudfront tag-resource --resource $arn --tags "Items=[{Key=Name,Value='$1'}]"
+
+	# NOTE
+
+	zid=$( aws --profile default route53 list-hosted-zones-by-name --dns-name subhelion.com --output text --query "HostedZones[0].Id" | cut -d / -f 3 )
+	echo $zid
+
+	aws route53 change-resource-record-sets --hosted-zone-id $zid --change-batch "{ 'Changes': [{ "Action": "UPSERT", "ResourceRecordSet": { "Name": "$1", "Type": "A",    "ResourceRecords": [{ "Value": "$ddn." }] } }]
+	aws route53 change-resource-record-sets --hosted-zone-id $zid --change-batch "{ 'Changes': [{ "Action": "UPSERT", "ResourceRecordSet": { "Name": "$1", "Type": "AAAA", "ResourceRecords": [{ "Value": "$ddn." }] } }]
+}
+
+site_new code.subhelion.com
+
+# cafe.subhelion.com cafe.subhelion.com.s3.us-west-2.amazonaws.com
+# chat.subhelion.com
+# code.subhelion.com code.subhelion.com.s3-website-us-west-2.amazonaws.com
+# data.subhelion.com
+# find.subhelion.com
+# fund.subhelion.com
+# help.subhelion.com
+# play.subhelion.com
+# read.subhelion.com
+# shop.subhelion.com
+# site.subhelion.com
+# user.subhelion.com
+# vote.subhelion.com
+# wave.subhelion.com
+
+#     subhelion.com www.subhelion.com.s3.us-west-2.amazonaws.com
+# www.subhelion.com www.subhelion.com.s3.us-west-2.amazonaws.com
+
+#      belimoth.com belimoth.com.s3-website-us-west-2.amazonaws.com
+# cafe.belimoth.com cafe.belimoth.com.s3.amazonaws.com
+#  www.belimoth.com www.belimoth.com.s3.us-west-2.amazonaws.com
