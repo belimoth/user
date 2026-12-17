@@ -41,7 +41,6 @@ end
 # hack
 
 [[ ":$PATH:" == *":/a/user:"* ]] || {
-	use
 	use code
 	use data
 	use easy

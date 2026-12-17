@@ -4,8 +4,6 @@
 
 set -o errexit
 
-use
-
 [[ -z $1 ]] && err
 
 slug=$1

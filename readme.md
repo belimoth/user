@@ -61,7 +61,7 @@ todo
 This will clone `user` into `~/desktop/user`, and create additional folders on the desktop.
 
 ```
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/user_install | bash
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash
 ```
 
 #### `~/.bashrc`
@@ -91,8 +91,6 @@ user_name_github=your_github_user_name
 #
 
 source $user_path/user/init
-
-use
 ```
 
 ### Intent

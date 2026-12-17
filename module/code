@@ -2,8 +2,6 @@
 
 set -o allexport
 
-use
-
 use git
 use hub
 
