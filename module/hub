@@ -30,5 +30,5 @@ has gh && function hub_new {
 }
 
 function hub_url {
-	echo git@github.com:${1}.git
+	echo https://github.com/${1}.git
 }

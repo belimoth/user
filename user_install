@@ -20,4 +20,4 @@ reg text
 reg vend
 reg void
 
-[[ -d ~/desktop/user/.git ]] || git clone git@github.com:subhelion/user.git ~/desktop/user
+[[ -d ~/desktop/user/.git ]] || git clone https://github.com/subhelion/user.git ~/desktop/user
