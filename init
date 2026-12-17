@@ -12,6 +12,10 @@ MSYS=winsymlinks:nativestrict
 PWD=$( cygpath --unix $( pwd ) )
 PWD=${PWD/#$HOME/\~}
 
+function md {
+	mkdir --parents "$@"
+}
+
 function var {
 	[[ -v $1 ]] || [[ -z $2 ]] && declare $1    && return
 	[[ -v $1 ]] || [[ -z $2 ]] || declare $1=$2 && return
