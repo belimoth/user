@@ -14,8 +14,11 @@
 	"editor.renderLineHighlight": "none",
 	"editor.roundedSelection": false,
 	"editor.selectionHighlight": false,
-	"editor.semanticHighlighting.enabled": false,
 	"editor.trimAutoWhitespace": true,
+
+	// text editor/color
+	"editor.semanticHighlighting.enabled": false,
+	"editor.maxTokenizationLineLength": 0,
 
 	// text editor/cursor
 	"editor.cursorSurroundingLines": 1,
@@ -99,9 +102,9 @@
 	"terminal.integrated.windowsEnableConpty": false, // NOTE https://github.com/microsoft/vscode/issues/75141
 
 	// features/terminal/profiles
-	"terminal.integrated.defaultProfile.windows": "bash",
+	// "terminal.integrated.defaultProfile.windows": "bash",
 	"terminal.integrated.profiles.windows" : {
-		"bash" : { "path": "C:\\Program Files\\Git\\bin\\bash.exe" }
+		"bash" : { "path": "bash" }
 	},
 
 	// features/problems
@@ -123,6 +126,9 @@
 	// extensions/cpp
 	"C_Cpp.autoAddFileAssociations": false,
 	"C_Cpp.dimInactiveRegions": false,
+	"C_Cpp.autocomplete": "disabled",
+	"C_Cpp.codeFolding": "disabled",
+	"C_Cpp.enhancedColorization": "disabled",
 
 	// extensions/git
 	"git.confirmSync": false, // NOTE tour
@@ -152,16 +158,13 @@
 	"window.commandCenter": false,
 	"workbench.layoutControl.enabled": false,
 	"workbench.editor.empty.hint": "hidden",
-	"C_Cpp.autocomplete": "disabled",
-	"C_Cpp.codeFolding": "disabled",
-	"editor.maxTokenizationLineLength": 0,
-	"C_Cpp.enhancedColorization": "disabled",
 	"[markdown]": {
 		"editor.defaultFormatter": "fcrespo82.markdown-table-formatter"
 	},
 	"debug.console.wordWrap": false,
 	"html.format.wrapAttributes": "preserve",
 	"html.format.wrapLineLength": 0,
+	"html.autoCreateQuotes" : false,
 	"javascript.autoClosingTags": false,
 	"javascript.suggestionActions.enabled": false,
 	"javascript.updateImportsOnPaste.enabled": false,

@@ -6,12 +6,8 @@ set -o allexport
 
 NO_COLOR=1
 
-alias dit=edit
 alias ls="ls -1"
 alias md="mkdir --parents"
-alias begin="{"
-alias then="{"
-alias end="}"
 
 user_bell=none
 user_name=belimoth
@@ -34,9 +30,9 @@ user_user=zach
 
 source $user_path/user/init
 
-function init begin
+function init {
 	source ~/desktop/user/profile/$user_name/init
-end
+}
 
 # hack
 

@@ -51,7 +51,7 @@ function site_new {
 
 	echo $1
 
-	# aws --profile default s3api head-bucket --bucket $1 >/dev/null 2>&1 && err site $1 already exists
+	# aws --profile default s3api head-bucket --bucket $1 >/dev/null 2>&1 || err site $1 already exists
 	# aws --profile default s3 mb s3://$1 --region us-west-2
 	# aws --profile default s3 website s3://$1 --index-document index.html --error-document error.html
 
