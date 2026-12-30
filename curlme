@@ -17,9 +17,9 @@ function reg {
 	mkdir --parents $user_path/$1
 }
 
-# reg code
-# reg data
-# reg file
+reg code
+reg data
+reg file
 
 [[ -d $user_path/user ]] || git clone https://github.com/subhelion/user.git $user_path/user
 
