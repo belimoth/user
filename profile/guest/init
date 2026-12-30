@@ -6,6 +6,4 @@ user_bell=none
 user_name=guest
 user_path=~/user
 
-[[ -f $user_path/user/init ]] || exit 0
-
-source $user_path/user/init
+[[ -f $user_path/user/init ]] && source $user_path/user/init
