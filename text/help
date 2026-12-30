@@ -1,0 +1,95 @@
+# Help 0
+
+# Help 1.0   Modules
+
+# Help 1.1.0 Modules - core
+
+# Help 1.1.1 Modules - core - git
+
+use git
+
+# Help 1.1.2 Modules - core - os
+
+use os
+use os_windows
+
+# Help 1.2.0 Modules - ease
+#
+# Help 1.2.1 Modules - ease - a
+
+use a
+
+# Help 1.2.2 Modules - ease - code, data, file
+
+use code
+
+code_drop
+code_list
+code_pull
+code_push
+code_save
+
+use data
+
+data_drop
+data_list
+data_pull
+data_push
+data_save
+
+use file
+
+file_drop
+file_list
+file_pull
+file_push
+file_save
+
+# Help 1.2.3 Modules - ease - form
+
+use form
+
+# Help 1.3.0 Modules - easy
+
+use easy
+
+# Help 2.0 Commands
+# Help 2.1 Commands - easy/list
+
+list     # List current project
+list     # List all local projects
+list all # List all projects
+
+# Help 2.2 Commands - easy/drop, easy/save
+
+drop # Drop the current project
+save # Save the current project
+
+# Help 2.3 Commands - easy/pull, easy/push, easy/sync
+
+pull        # Pull the current project from hub
+pull <slug> # Pull the specified project from hub
+push        # Push the current project to hub
+sync        # Sync the current project with hub
+
+# Help 2.4 Commands - easy/edit
+
+edit                          # Run the editor
+edit <slug>                   # Pull if necessary, and then edit the specified project
+edit code                     # Edit all projects at once
+edit new                      # Edit a new untitled project
+edit new <slug>               # Edit a new personal project
+edit new <user> <team> <name> # Edit a new private project
+edit user                     # Edit this repo
+
+# Help 2.5 Commands - easy, other
+
+home           # Navigate to the home folder
+open           # Run the browser
+open <command> # Run the browser version of a command instead of the shell version
+size           # Size the current project
+size <command> # Dry run a command and report on the size impact
+size <slug>    # Size the specified project
+size all       # Size all projects
+size total     # Size total system footprint
+view           # Run the explorer
