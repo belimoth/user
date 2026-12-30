@@ -10,7 +10,7 @@ reg code
 reg data
 reg file
 
-[[ -d ~/desktop/user/.git ]] || git clone https://github.com/subhelion/user.git ~/desktop/user
+[[ -d ~/desktop/user ]] || git clone https://github.com/subhelion/user.git ~/desktop/user
 
 echo $1
 echo $1
