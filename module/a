@@ -16,4 +16,6 @@ path /a/user
 [[ -z $user_name ]] && [[ -d /a/user/profile/$user_name      ]] && path   /a/user/profile/$user_name
 [[ -z $user_name ]] && [[ -f /a/user/profile/$user_name/init ]] && source /a/user/profile/$user_name/init
 
+cd /a
+
 return 0
