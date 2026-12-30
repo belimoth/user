@@ -1,0 +1,5 @@
+#!/bin/bash
+
+# todo
+
+reg delete /f "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\MyComputer\NameSpace" /v "{0DB7E03F-FC29-4DC6-9020-FF41B59E513A}"
