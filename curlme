@@ -18,7 +18,6 @@ echo $1
 echo $1
 echo $1
 
-return 0
 exit 0
 
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash -s -- belimoth
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/refs/heads/main/curlme | bash -s -- belimoth

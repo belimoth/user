@@ -61,7 +61,7 @@ todo
 This will clone `user` into `~/desktop/user`, and create additional folders on the desktop.
 
 ```
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/refs/heads/main/curlme | bash
 ```
 
 #### `~/.bashrc`
