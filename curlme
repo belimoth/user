@@ -2,30 +2,35 @@
 
 set -o errexit
 
+export user_name=${user_name:=guest}
+source <(curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/profile/$user_name/init)
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/profile/$user_name/init | bash -c source
+user_path=${user_path:=~/user}
+
+echo $user_name
+echo $user_path
+
 function reg {
-	mkdir --parents ~/desktop/$1
+	mkdir --parents $user_path/$1
 }
 
-reg code
-reg data
-reg file
+# reg code
+# reg data
+# reg file
 
-[[ -d ~/desktop/user ]] || git clone https://github.com/subhelion/user.git ~/desktop/user
+[[ -d $user_path/user ]] || git clone https://github.com/subhelion/user.git $user_path/user
 
-echo $1
-echo $1
-echo $1
-echo $1
-echo $1
-
-echo $user_path
-echo $user_path
-echo $user_path
-echo $user_path
-echo $user_path
+source $user_path/user/profile/$user_name/init
 
 exit 0
 
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | user_path=test bash
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | user_name=belimoth bash
 curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash
-user_path=test curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash
 curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash -s -- belimoth
+
+cat $user_path/user/curlme
+cat $user_path/user/curlme | bash
+cat $user_path/user/curlme | user_path=test bash
+cat $user_path/user/curlme | bash

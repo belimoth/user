@@ -1,6 +1,6 @@
 #!/bin/bash
 
-[[ "${BASH_SOURCE[0]}" == "${0}" ]] && err "usage: source $user_path/init"
+[[ "${BASH_SOURCE[0]}" == "${0}" ]] && err "usage: source $user_path/user/init"
 
 set -o allexport
 
@@ -32,7 +32,7 @@ var user_user $( whoami )
 var user_path ~/desktop
 var user_bell none
 
-bind "set bell-style $user_bell"
+# bind "set bell-style $user_bell"
 
 function path {
 	[[ -z $1 ]] && { echo $PATH | tr : "\n"; return; }
