@@ -1,5 +1,3 @@
-#!/bin/bash
-
 set -o allexport
 
 user_bell=none
