@@ -3,12 +3,26 @@
 set -o errexit
 
 export user_name=${user_name:=guest}
-source <(curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/profile/$user_name/init)
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/profile/$user_name/init | bash -c source
-user_path=${user_path:=~/user}
 
 echo $user_name
+echo $user_name
+echo $user_name
+echo $user_name
+
+echo https://raw.githubusercontent.com/subhelion/user/main/profile/$user_name/init
+echo https://raw.githubusercontent.com/subhelion/user/main/profile/$user_name/init
+echo https://raw.githubusercontent.com/subhelion/user/main/profile/$user_name/init
+echo https://raw.githubusercontent.com/subhelion/user/main/profile/$user_name/init
+
+source <( curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/profile/$user_name/init )
+user_path=${user_path:=~/user}
+
 echo $user_path
+echo $user_path
+echo $user_path
+echo $user_path
+
+exit 0
 
 function reg {
 	mkdir --parents $user_path/$1
@@ -32,5 +46,6 @@ curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/c
 
 cat $user_path/user/curlme
 cat $user_path/user/curlme | bash
-cat $user_path/user/curlme | user_path=test bash
+cat $user_path/user/curlme | user_path=test  bash
+cat $user_path/user/curlme | user_name=guest bash
 cat $user_path/user/curlme | bash
