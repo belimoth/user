@@ -3,15 +3,8 @@
 set -o errexit
 
 export user_name=${user_name:=guest}
-
-echo user_name $user_name
-
 source <( curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/profile/$user_name/init | tail -n +2 )
 user_path=${user_path:=~/user}
-
-echo user_path $user_path
-
-exit 0
 
 function reg {
 	mkdir --parents $user_path/$1
@@ -19,7 +12,11 @@ function reg {
 
 reg code
 reg data
+reg drop
 reg file
+reg text
+reg vend
+reg void
 
 [[ -d $user_path/user ]] || git clone https://github.com/subhelion/user.git $user_path/user
 

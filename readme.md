@@ -10,13 +10,22 @@ todo
 
 #### Base commands
 
-|                    |                                            |
-|--------------------|--------------------------------------------|
-| `get <module>`     | Reserved, along with the `get_` name space |
-| `has <module>`     | Reserved, along with the `has_` name space |
-| `use`              | --                                         |
-| `use <module>`     | --                                         |
-| `use <get_module>` | --                                         |
+|                            |                                            |
+|----------------------------|--------------------------------------------|
+| `get <module>`             | Reserved, along with the `get_` name space |
+| `has <module>`             | Reserved, along with the `has_` name space |
+|                            |                                            |
+| `use`                      | --                                         |
+| `use <module>`             | --                                         |
+| `use <get_module>`         | --                                         |
+|                            |                                            |
+| `var <variable>`           | --                                         |
+| `var <variable> <default>` | --                                         |
+| `let <variable> <value>`   | --                                         |
+|                            |                                            |
+| `path <path>               | --                                         |
+| `skip`                     | --                                         |
+| `skip <statement>`         | --                                         |
 
 #### Modules: development, system administration, and vendor services
 
@@ -96,7 +105,7 @@ This is a **collaborative** library; Instead of being devloped in a producer-con
 | Step 1 | Download and install the library                                              |
 | Step 2 | Read other `user` users' profiles' files to see what is possible              |
 | Step 3 | Fill out your `profile` folder, especially `user/profile/your_user_name/init` |
-| Step 4 | Read the rest of the code and make modifications as needed                 |
+| Step 4 | Read the rest of the code and make modifications as needed                    |
 | Step 5 | Add your `user_name` to the list at the bottom of this document               |
 
 ## Help
