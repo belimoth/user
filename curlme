@@ -18,6 +18,14 @@ echo $1
 echo $1
 echo $1
 
+echo $user_path
+echo $user_path
+echo $user_path
+echo $user_path
+echo $user_path
+
 exit 0
 
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/refs/heads/main/curlme | bash -s -- belimoth
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash
+user_path=test curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash -s -- belimoth
