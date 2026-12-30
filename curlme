@@ -1,7 +1,5 @@
 #!/bin/bash
 
-# curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash -- belimoth
-
 set -o errexit
 
 function reg {
@@ -12,10 +10,15 @@ reg code
 reg data
 reg file
 
-git clone https://github.com/subhelion/user.git ~/desktop/user
+[[ -d ~/desktop/user/.git ]] || git clone https://github.com/subhelion/user.git ~/desktop/user
 
 echo $1
 echo $1
 echo $1
 echo $1
 echo $1
+
+return 0
+exit 0
+
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash -s -- belimoth
