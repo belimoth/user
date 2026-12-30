@@ -14,10 +14,7 @@ function reg {
 
 reg code
 reg data
-reg drop
 reg file
-reg text
-reg vend
 reg void
 
 [[ -d ~/desktop/user/.git ]] || git clone https://github.com/subhelion/user.git ~/desktop/user
