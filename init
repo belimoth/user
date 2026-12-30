@@ -1,20 +1,15 @@
 #!/bin/bash
 
+# reserved names: var, let, path, skip, err, has, use, md
+
 [[ "${BASH_SOURCE[0]}" == "${0}" ]] && err "usage: source $user_path/user/init"
 
 set -o allexport
-
-alias md="mkdir --parents"
-alias skip=":"
 
 MSYS=winsymlinks:nativestrict
 
 PWD=$( cygpath --unix $( pwd ) )
 PWD=${PWD/#$HOME/\~}
-
-function md {
-	mkdir --parents "$@"
-}
 
 function var {
 	[[ -v $1 ]] || [[ -z $2 ]] && declare $1    && return
@@ -29,7 +24,7 @@ function let {
 
 var user_name $( whoami )
 var user_user $( whoami )
-var user_path ~/desktop
+var user_path ~/user
 var user_bell none
 
 # bind "set bell-style $user_bell"
@@ -41,6 +36,10 @@ function path {
 
 path $user_path/user
 path $user_path/user/profile/$user_name
+
+function skip {
+	: "$@"
+}
 
 function err {
 	echo error: $@

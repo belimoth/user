@@ -24,17 +24,3 @@ function reg {
 [[ -d $user_path/user ]] || git clone https://github.com/subhelion/user.git $user_path/user
 
 source $user_path/user/profile/$user_name/init
-
-exit 0
-
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | user_path=test bash
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | user_name=belimoth bash
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash -s -- belimoth
-
-cat $user_path/user/curlme
-cat $user_path/user/curlme | bash
-cat $user_path/user/curlme | user_path=test  bash
-cat $user_path/user/curlme | user_name=guest bash
-cat $user_path/user/curlme | bash

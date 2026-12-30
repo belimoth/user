@@ -2,7 +2,6 @@
 
 set -o allexport
 
-user_bell=none
 user_name=guest
 user_path=~/user
 

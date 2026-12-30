@@ -58,10 +58,14 @@ todo
 
 ### Installation
 
-This will clone `user` into `~/desktop/user`, and create additional folders on the desktop.
+This will clone `user` into `~/user/user`.
 
 ```
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/refs/heads/main/curlme | bash
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash
+
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | user_name=guest bash
+
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | user_name=your_user_name bash
 ```
 
 #### `~/.bashrc`
@@ -77,18 +81,8 @@ source ~/desktop/user/profile/your_user_name/init
 
 set -o allexport
 
-# required
-
 user_name=your_user_name
 user_path=~/desktop
-
-# optional
-
-user_team=subhelion
-user_user=your_local_pc_user_name
-user_name_github=your_github_user_name
-
-#
 
 source $user_path/user/init
 ```
@@ -102,7 +96,7 @@ This is a **collaborative** library; Instead of being devloped in a producer-con
 | Step 1 | Download and install the library                                              |
 | Step 2 | Read other `user` users' profiles' files to see what is possible              |
 | Step 3 | Fill out your `profile` folder, especially `user/profile/your_user_name/init` |
-| Step 4 | Read the rest of source code and make modifications as needed                 |
+| Step 4 | Read the rest of the code and make modifications as needed                 |
 | Step 5 | Add your `user_name` to the list at the bottom of this document               |
 
 ## Help
