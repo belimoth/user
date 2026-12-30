@@ -24,11 +24,13 @@ echo silo: $silo
 }
 
 [[ $silo == data ]] && {
-	start $user_open_data "$@"; exit; }
+	start $user_open_data "$@"
+	exit
 }
 
 [[ $silo == text ]] && {
-	start $user_open_text "$@"; exit; }
+	start $user_open_text "$@"
+	exit
 }
 
 start $user_open "$@"
