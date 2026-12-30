@@ -19,7 +19,8 @@ echo silo: $silo
 
 [[ $silo == code ]] && {
 	[[ -z $1 ]] ||
-	start $user_open_code "$@"; exit; }
+	start $user_open_code "$@"
+	exit
 }
 
 [[ $silo == data ]] && {
