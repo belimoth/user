@@ -1,20 +1,21 @@
 #!/bin/bash
 
+# curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash -- belimoth
+
 set -o errexit
 
-alias md="mkdir --parents"
-
-function md {
-	mkdir --parents "$@"
-}
-
 function reg {
-	[[ -d ~/desktop/$1 ]] || md ~/desktop/$1
+	mkdir --parents ~/desktop/$1
 }
 
 reg code
 reg data
 reg file
-reg void
 
-[[ -d ~/desktop/user/.git ]] || git clone https://github.com/subhelion/user.git ~/desktop/user
+git clone https://github.com/subhelion/user.git ~/desktop/user
+
+echo $1
+echo $1
+echo $1
+echo $1
+echo $1
