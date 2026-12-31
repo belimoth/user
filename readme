@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 exit 0
 
@@ -65,7 +65,7 @@ source ~/user/profile/your_user_name/init
 
 # ~/user/profile/your_user_name/init
 
-#!/bin/bash
+#!/bin/env bash
 set -o allexport
 user_name=your_user_name
 user_path=~/user

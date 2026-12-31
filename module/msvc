@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 function use_msvc {
 	# winget install --id Microsoft.VisualStudio.BuildTools

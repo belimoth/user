@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 # skip ${user_open:=msedge}
 var user_open msedge

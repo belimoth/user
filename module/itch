@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 function use_itch {
 	echo https://broth.itch.zone/butler/{platform}/{version}/archive/default

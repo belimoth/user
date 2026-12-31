@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 function reg {
 	eval "function get_$1 { gem install ${2:-$1}; }"

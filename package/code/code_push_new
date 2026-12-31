@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 [[ -z $1 ]] && err
 slug=$1

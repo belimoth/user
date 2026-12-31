@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 year=$( date +"%Y" )
 name=$( date --iso-8601 ).txt

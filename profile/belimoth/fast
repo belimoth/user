@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 function fast_init_load {
 	[[ -f ~/desktop/void/user/init ]] || return 1

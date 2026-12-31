@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 function reg {
 	[[ $( type -t "use_$1" ) == function ]] && return

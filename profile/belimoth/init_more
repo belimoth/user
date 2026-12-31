@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 user_name_bb=         # bitbucket
 user_name_gc=         # google code

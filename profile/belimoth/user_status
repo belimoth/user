@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/env bash
 
 echo user status aws;  aws  --version; echo
 echo user status bash; bash --version; echo
