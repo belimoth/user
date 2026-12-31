@@ -55,15 +55,15 @@ skip <statement>         # Same as : <statement>
 
 # Pick one
 
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | bash
-curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | user_name=guest bash
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | env bash
+curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | user_name=guest env bash
 curl --silent --location https://raw.githubusercontent.com/subhelion/user/main/curlme | user_name=your_user_name bash
 
 # ~/.bashrc
 
-source ~/user/profile/your_user_name/init
+source ~/user/user/profile/your_user_name/init
 
-# ~/user/profile/your_user_name/init
+# ~/user/user/profile/your_user_name/init
 
 #!/bin/env bash
 set -o allexport
