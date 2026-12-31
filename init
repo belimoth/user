@@ -1,31 +1,38 @@
 #!/bin/bash
+# shellcheck disable=SC2046,SC2086
 
 # reserved names: var, let, path, skip, err, has, use, md
 
-[[ "${BASH_SOURCE[0]}" == "${0}" ]] && err "usage: source $user_path/user/init"
+[[ "${BASH_SOURCE[0]}" == "${0}" ]] && err "usage: source <user_path>/user/init"
 
 set -o allexport
 
+# shellcheck disable=SC2034
 MSYS=winsymlinks:nativestrict
 
 PWD=$( cygpath --unix $( pwd ) )
 PWD=${PWD/#$HOME/\~}
 
-function var {
-	[[ -v $1 ]] || [[ -z $2 ]] && declare $1    && return
-	[[ -v $1 ]] || [[ -z $2 ]] || declare $1=$2 && return
-	eval "$1=$2" && return
-	return 1
-}
+# function var {
+# 	[[ -v $1 ]] || [[ -z $2 ]] && declare $1    && return
+# 	[[ -v $1 ]] || [[ -z $2 ]] || declare $1=$2 && return
+# 	eval "$1=$2" && return
+# 	return 1
+# }
+#
+# function let {
+# 	declare $1=$2
+# }
+#
+# var user_name $( whoami )
+# var user_user $( whoami )
+# var user_path ~/user
+# var user_bell none
 
-function let {
-	declare $1=$2
-}
-
-var user_name $( whoami )
-var user_user $( whoami )
-var user_path ~/user
-var user_bell none
+user_name=${user_name:=$( whoami )}
+user_user=${user_user:=$( whoami )}
+user_path=${user_path:=~/user}
+user_bell=${user_bell:=none}
 
 # bind "set bell-style $user_bell"
 
@@ -42,7 +49,7 @@ function skip {
 }
 
 function err {
-	echo error: $@
+	echo error: "$@"
 	return 1
 }
 
@@ -61,6 +68,7 @@ function use {
 
 	[[ $( type -t use_$1 ) == function ]] && { eval "use_$1";                    stub $1; }
 	[[ -d ~/desktop/user/package/$1    ]] && { path   ~/desktop/user/package/$1; stub $1; }
+	# shellcheck disable=SC1090
 	[[ -f ~/desktop/user/module/$1     ]] && { source ~/desktop/user/module/$1;  stub $1; }
 }
 
